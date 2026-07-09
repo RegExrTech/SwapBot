@@ -6,6 +6,8 @@ from DiscordConfig import Config as DiscordConfig
 import praw
 
 def get_json_data(fname):
+	if ".swp" == fname[-4:]:
+		return {}
 	try:
 		with open(fname) as json_data:
 			data = json.load(json_data)
@@ -59,6 +61,7 @@ class Config():
 		self.booster_check_count_threshold = self.raw_config['booster_check_count_threshold']
 		self.booster_check_hours_threshold = self.raw_config['booster_check_hours_threshold']
 		self.booster_check_max_score = self.raw_config['booster_check_max_score']
+		self.message_thresholds = self.raw_config['message_thresholds']
 
 	def get_gets_flair_from(self, initial_list):
 		gets_flair_from = []
@@ -67,6 +70,8 @@ class Config():
 		if initial_list[0] == "*":
 			for fname in os.listdir('config'):
 				raw_config = get_json_data("config/"+fname)
+				if not raw_config:
+					continue
 				if raw_config["subreddit_name"] in initial_list:
 					continue
 				if raw_config["subreddit_name"] == self.subreddit_name:
@@ -79,9 +84,9 @@ class Config():
 	def get_gives_flair_to(self, sub_name):
 		gives_flair_to = []
 		for fname in os.listdir('config'):
-			if '.swp' in fname:
-				continue
 			raw_config = get_json_data("config/"+fname)
+			if not raw_config:
+				continue
 			if raw_config['subreddit_name'] == self.subreddit_name:
 				continue
 			if not raw_config['gets_flair_from']:
@@ -99,3 +104,11 @@ class Config():
 		fname = "config/" + self.subreddit_name.lower() + ".json"
 		with open(fname, 'w') as outfile:  # Write out new data
 			outfile.write(json.dumps(self.raw_config, sort_keys=True, indent=4))
+
+if __name__ == '__main__':
+	import os
+	subnames = [x.split(".")[0] for x in os.listdir("config/")]
+	for subname in subnames:
+		config = Config(subname)
+		config.raw_config['message_thresholds'] = {}
+		config.dump()

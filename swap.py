@@ -213,6 +213,11 @@ def update_single_user_flair(sub, sub_config, author, swap_count, non_updated_us
 	else:
 		print("Assigning flair " + swap_count + " to user " + author + " with template_id: " + template)
 		print("==========")
+	if str(swap_count) in sub_config.message_thresholds:
+		try:
+			config.reddit_object.redditor(author).message(subject="A message from r/" + config.subreddit_display_name + " regarding your flair score.", message=sub_config.message_thresholds[str(swap_count)])
+		except:
+			logger.log("Unable to send message to u/" + author + " from u/" + config.bot_username + " with content " + sub_config.message_thresholds[str(swap_count)])
 	return flair_text
 
 def set_active_comments_and_messages(reddit, sub, bot_name, comments, messages, new_ids, sub_config):
