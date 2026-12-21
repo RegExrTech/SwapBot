@@ -12,8 +12,8 @@ import re
 import requests
 
 # modify here
-ids = set(["gdknvr"])
-authors = set([x.lower() for x in ["hbacorn"]])
+ids = set([])
+authors = set([x.lower() for x in ["wubbalubba--dubdub"]])
 
 request_url = "http://0.0.0.0:8000"
 
@@ -481,6 +481,7 @@ def main():
 		GetIdsFromUsername('CompletedTradeThread'.lower(), reddit, ids)
 	elif sub_name in ["giftcardexchange", "watchexchange", "ygomarketplace"]:
 		GetIdsFromReddit(feedback_sub, authors, ids)
+
 
 	if sub_name == "watchexchange":
 		users_to_confirmations = GetUserCountsWatchExchangeFeedback(authors, ids, sub_config)
