@@ -160,6 +160,8 @@ def main(config):
 						except Exception as e:
 							logger.log("Unable to send a message to u/" + reddit_username + " for discord user " + str(discord_username) + " on community " + config.subreddit_name, e)
 							reply_text = "Sorry, I was unable to send a message to that username. Please check your spelling and try again. If you spelled the name correct, it is possible you have chat messages disabled. Please visit https://www.reddit.com/settings/privacy and set `Who can send you chat requests` to `everybody`."
+					elif "NOT_WHITELISTED" in error_text:
+						reply_text = "Sorry <@" + str(discord_user_id) + ">, I was unable to send a message to you because you have DMs disabled on reddit. Please navigat to https://www.reddit.com/settings/privacy, then click \"Who can send you chat requests\" and enter u/IdentityConfirmer under the \"Always allow chat requests from\" section of the window that appears. Once you enter that username, hit \"Done\" to save your changes, then send another message in this channel to attempt the pairing process again."
 					else:
 						logger.log("Unable to send a message to u/" + reddit_username + " for discord user " + str(discord_username) + " on community " + config.subreddit_name, e)
 						reply_text = "Sorry, <@" + str(discord_user_id) + ">, I was unable to send a message to that username. Please check your spelling and try again."
