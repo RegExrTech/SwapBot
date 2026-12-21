@@ -1,5 +1,15 @@
 {
     "reddit": {
+        "-_abc-": {
+            "transactions": [
+                {
+                    "comment_id": "na5eibd",
+                    "partner": "gartogg35",
+                    "post_id": "1mhogyq",
+                    "timestamp": 1755921779
+                }
+            ]
+        },
         "17738121": {
             "transactions": [
                 {
@@ -30,6 +40,38 @@
             "legacy_count": 1,
             "transactions": []
         },
+        "_big_nerd": {
+            "transactions": [
+                {
+                    "comment_id": "p3t2xsq",
+                    "partner": "mnak_",
+                    "post_id": "1ugnuoa",
+                    "timestamp": 1786800942
+                }
+            ]
+        },
+        "_takezo": {
+            "transactions": [
+                {
+                    "comment_id": "oi9m7it",
+                    "partner": "pepper2moss",
+                    "post_id": "1smnvml",
+                    "timestamp": 1777153093
+                },
+                {
+                    "comment_id": "ohx6tgh",
+                    "partner": "investigatorno2277",
+                    "post_id": "1smnvml",
+                    "timestamp": 1777320056
+                },
+                {
+                    "comment_id": "ojwyjlv",
+                    "partner": "chewdizzle12",
+                    "post_id": "1smnvml",
+                    "timestamp": 1777920147
+                }
+            ]
+        },
         "acceptable_west_1349": {
             "transactions": [
                 {
@@ -37,6 +79,22 @@
                     "partner": "animeguru",
                     "post_id": "1ehsa7v",
                     "timestamp": 1723345389
+                }
+            ]
+        },
+        "after-host-8189": {
+            "transactions": [
+                {
+                    "comment_id": "mkmyhoe",
+                    "partner": "pjvedder89",
+                    "post_id": "1jjw1jj",
+                    "timestamp": 1743418816
+                },
+                {
+                    "comment_id": "myc6562",
+                    "partner": "fuzzypurplething",
+                    "post_id": "1l81m70",
+                    "timestamp": 1750204131
                 }
             ]
         },
@@ -105,6 +163,36 @@
                     "partner": "stevethepigeon",
                     "post_id": "1h2xv64",
                     "timestamp": 1733537819
+                },
+                {
+                    "comment_id": "mod3q9b",
+                    "partner": "onelengthiness5598",
+                    "post_id": "1jykkm4",
+                    "timestamp": 1745288096
+                },
+                {
+                    "comment_id": "n6yrpj4",
+                    "partner": "margente",
+                    "post_id": "1mcbjsy",
+                    "timestamp": 1754353691
+                },
+                {
+                    "comment_id": "nc3ty3b",
+                    "partner": "gartogg35",
+                    "post_id": "1n1rv25",
+                    "timestamp": 1756857625
+                },
+                {
+                    "comment_id": "njvv88h",
+                    "partner": "unaffiliatedz",
+                    "post_id": "1o55ssr",
+                    "timestamp": 1760665498
+                },
+                {
+                    "comment_id": "nl2sii3",
+                    "partner": "relevant-ad-7195",
+                    "post_id": "1o6hl42",
+                    "timestamp": 1761278237
                 }
             ]
         },
@@ -185,6 +273,12 @@
                     "partner": "acceptable_west_1349",
                     "post_id": "1ehsa7v",
                     "timestamp": 1723345389
+                },
+                {
+                    "comment_id": "nd02nr3",
+                    "partner": "gartogg35",
+                    "post_id": "1n56ot7",
+                    "timestamp": 1757290921
                 }
             ]
         },
@@ -249,6 +343,38 @@
                 }
             ]
         },
+        "atmostatux": {
+            "transactions": [
+                {
+                    "comment_id": "ngdvmfj",
+                    "partner": "gartogg35",
+                    "post_id": "1nl8hbv",
+                    "timestamp": 1758925471
+                },
+                {
+                    "comment_id": "oukc7qc",
+                    "partner": "gartogg35",
+                    "post_id": "1ucyx56",
+                    "timestamp": 1782762023
+                },
+                {
+                    "comment_id": "ovj0gjg",
+                    "partner": "jmoney003",
+                    "post_id": "1uj2lgr",
+                    "timestamp": 1783182853
+                }
+            ]
+        },
+        "azneggrolls": {
+            "transactions": [
+                {
+                    "comment_id": "mk800xk",
+                    "partner": "jazzlike_base_1443",
+                    "post_id": "1ji8u3h",
+                    "timestamp": 1743193846
+                }
+            ]
+        },
         "baahlar": {
             "transactions": [
                 {
@@ -256,6 +382,140 @@
                     "partner": "callousparade",
                     "post_id": "1ddmvvp",
                     "timestamp": 1719247256
+                }
+            ]
+        },
+        "babyfirehawk": {
+            "transactions": [
+                {
+                    "comment_id": "ndwfuey",
+                    "partner": "gartogg35",
+                    "post_id": "1n1rv25",
+                    "timestamp": 1757717628
+                },
+                {
+                    "comment_id": "ngf49x7",
+                    "partner": "professional-fact263",
+                    "post_id": "1nf409g",
+                    "timestamp": 1758942559
+                },
+                {
+                    "comment_id": "ni1jrcx",
+                    "partner": "fuzzypurplething",
+                    "post_id": "1nost34",
+                    "timestamp": 1759765143
+                },
+                {
+                    "comment_id": "njgvpxd",
+                    "partner": "nazz4232",
+                    "post_id": "1nvd6xw",
+                    "timestamp": 1760475599
+                },
+                {
+                    "comment_id": "omj3njv",
+                    "partner": "gartogg35",
+                    "post_id": "1tb4ymp",
+                    "timestamp": 1779129824
+                }
+            ]
+        },
+        "beautifuleither1269": {
+            "transactions": [
+                {
+                    "comment_id": "mb0b966",
+                    "partner": "eziomarsden",
+                    "post_id": "1hxs6e2",
+                    "timestamp": 1738710286
+                }
+            ]
+        },
+        "beenie509": {
+            "transactions": [
+                {
+                    "comment_id": "odmdvwn",
+                    "partner": "relevant-ad-7195",
+                    "post_id": "1rp8qb4",
+                    "timestamp": 1775138524
+                },
+                {
+                    "comment_id": "opz6638",
+                    "partner": "gartogg35",
+                    "post_id": "1tttk1d",
+                    "timestamp": 1780694395
+                },
+                {
+                    "comment_id": "p0qv895",
+                    "partner": "tendies_always",
+                    "post_id": "1v89zze",
+                    "timestamp": 1785444786
+                },
+                {
+                    "comment_id": "ph081cg",
+                    "partner": "unaffiliatedz",
+                    "post_id": "1wlowrt",
+                    "timestamp": 1792114877
+                }
+            ]
+        },
+        "behindthehype": {
+            "transactions": [
+                {
+                    "comment_id": "ow03yuq",
+                    "partner": "rlopez2192",
+                    "post_id": "1ujc410",
+                    "timestamp": 1783427020
+                },
+                {
+                    "comment_id": "oxb88hy",
+                    "partner": "tendies_always",
+                    "post_id": "1us7m1s",
+                    "timestamp": 1783964157
+                },
+                {
+                    "comment_id": "oz6b6r8",
+                    "partner": "fuzzypurplething",
+                    "post_id": "1uz99ss",
+                    "timestamp": 1784765522
+                },
+                {
+                    "comment_id": "p1kkpgn",
+                    "partner": "nixongsp1992",
+                    "post_id": "1v25eeu",
+                    "timestamp": 1785812963
+                },
+                {
+                    "comment_id": "p6w62jg",
+                    "partner": "gartogg35",
+                    "post_id": "1vsqgar",
+                    "timestamp": 1788136403
+                },
+                {
+                    "comment_id": "19t26u50owg78",
+                    "partner": "gartogg35",
+                    "post_id": "1xy0tpy",
+                    "timestamp": 1795439163
+                },
+                {
+                    "comment_id": "19t7hh01lkzgk",
+                    "partner": "ideosinkrasee",
+                    "post_id": "1xy034f",
+                    "timestamp": 1795700332
+                },
+                {
+                    "comment_id": "19th59ghhn0ed",
+                    "partner": "unaffiliatedz",
+                    "post_id": "1xqmf99",
+                    "timestamp": 1796241681
+                }
+            ]
+        },
+        "bigchungusxdfunny": {
+            "transactions": [
+                {
+                    "comment_id": "m3j1yx3",
+                    "partner": "dino_rabbit",
+                    "post_id": "1hgload",
+                    "timestamp": 1735005117
                 }
             ]
         },
@@ -288,6 +548,16 @@
         "bjrm1215": {
             "legacy_count": 1,
             "transactions": []
+        },
+        "blahblah123129": {
+            "transactions": [
+                {
+                    "comment_id": "ou2jec0",
+                    "partner": "gartogg35",
+                    "post_id": "1ucyx56",
+                    "timestamp": 1782555739
+                }
+            ]
         },
         "blayz22": {
             "transactions": [
@@ -366,6 +636,18 @@
                     "partner": "silentquacker",
                     "post_id": "1egak8x",
                     "timestamp": 1723079064
+                },
+                {
+                    "comment_id": "o762acc",
+                    "partner": "yourboijim37",
+                    "post_id": "1qu05n3",
+                    "timestamp": 1772030154
+                },
+                {
+                    "comment_id": "o9h9os0",
+                    "partner": "gartogg35",
+                    "post_id": "1rh54o6",
+                    "timestamp": 1773060511
                 }
             ]
         },
@@ -416,6 +698,36 @@
                     "partner": "fuzzypurplething",
                     "post_id": "1gycvom",
                     "timestamp": 1733011481
+                },
+                {
+                    "comment_id": "orxdtk8",
+                    "partner": "chewdizzle12",
+                    "post_id": "1u36rux",
+                    "timestamp": 1781614688
+                },
+                {
+                    "comment_id": "osvp2jl",
+                    "partner": "pokemonpenguin",
+                    "post_id": "1u36rux",
+                    "timestamp": 1782012764
+                },
+                {
+                    "comment_id": "osyzem7",
+                    "partner": "swizzle213",
+                    "post_id": "1u36rux",
+                    "timestamp": 1782068400
+                },
+                {
+                    "comment_id": "ot2hys3",
+                    "partner": "p0staldave",
+                    "post_id": "1u36rux",
+                    "timestamp": 1782104774
+                },
+                {
+                    "comment_id": "19u1e42xpea76",
+                    "partner": "pokemonpenguin",
+                    "post_id": "1yejamm",
+                    "timestamp": 1797131361
                 }
             ]
         },
@@ -442,6 +754,12 @@
                     "partner": "bullet64",
                     "post_id": "1ciok2r",
                     "timestamp": 1715038309
+                },
+                {
+                    "comment_id": "m1gs4ay",
+                    "partner": "incara1010",
+                    "post_id": "1h3kl96",
+                    "timestamp": 1733885714
                 }
             ]
         },
@@ -483,6 +801,30 @@
                     "partner": "almon17",
                     "post_id": "1gxnk82",
                     "timestamp": 1733266868
+                },
+                {
+                    "comment_id": "m4j6us7",
+                    "partner": "gartogg35",
+                    "post_id": "1hjhg4q",
+                    "timestamp": 1735572685
+                },
+                {
+                    "comment_id": "micozxv",
+                    "partner": "gamegear90",
+                    "post_id": "1j7a12a",
+                    "timestamp": 1742349629
+                },
+                {
+                    "comment_id": "mqxc620",
+                    "partner": "swaggy_b",
+                    "post_id": "1k9849m",
+                    "timestamp": 1746561433
+                },
+                {
+                    "comment_id": "n7nu3ar",
+                    "partner": "gartogg35",
+                    "post_id": "1mhpb2y",
+                    "timestamp": 1754684383
                 }
             ]
         },
@@ -493,6 +835,38 @@
                     "partner": "secret_agent89",
                     "post_id": "1ai56rm",
                     "timestamp": 1707504210
+                }
+            ]
+        },
+        "ceej_miser": {
+            "transactions": [
+                {
+                    "comment_id": "nc4plzx",
+                    "partner": "ytotheellow",
+                    "post_id": "1mxmtpk",
+                    "timestamp": 1756869915
+                },
+                {
+                    "comment_id": "nlcnq0s",
+                    "partner": "gregdaniels81394",
+                    "post_id": "1o57qyv",
+                    "timestamp": 1761417864
+                },
+                {
+                    "comment_id": "o8voj7g",
+                    "partner": "gartogg35",
+                    "post_id": "1rc3ip4",
+                    "timestamp": 1772757148
+                }
+            ]
+        },
+        "chaoszerox": {
+            "transactions": [
+                {
+                    "comment_id": "p06eg08",
+                    "partner": "nixongsp1992",
+                    "post_id": "1v25eeu",
+                    "timestamp": 1785202121
                 }
             ]
         },
@@ -588,12 +962,88 @@
                     "partner": "mztredecim",
                     "post_id": "1eumwh8",
                     "timestamp": 1727143980
+                },
+                {
+                    "comment_id": "m68newg",
+                    "partner": "rascaldana",
+                    "post_id": "1hp3ts4",
+                    "timestamp": 1736496953
+                },
+                {
+                    "comment_id": "m7xq875",
+                    "partner": "eziomarsden",
+                    "post_id": "1hxs6e2",
+                    "timestamp": 1737269806
+                },
+                {
+                    "comment_id": "m9quwm7",
+                    "partner": "fuzzypurplething",
+                    "post_id": "1i3vgm3",
+                    "timestamp": 1738115407
+                },
+                {
+                    "comment_id": "n8d8y7j",
+                    "partner": "gartogg35",
+                    "post_id": "1mhogyq",
+                    "timestamp": 1755037000
+                },
+                {
+                    "comment_id": "o4wmqjo",
+                    "partner": "investigatorno2277",
+                    "post_id": "1qhpph2",
+                    "timestamp": 1770935886
+                },
+                {
+                    "comment_id": "obsma8s",
+                    "partner": "nixongsp1992",
+                    "post_id": "1rq7f6u",
+                    "timestamp": 1774202094
+                },
+                {
+                    "comment_id": "og0t3ij",
+                    "partner": "nimbian",
+                    "post_id": "1s7syn9",
+                    "timestamp": 1776118036
+                },
+                {
+                    "comment_id": "ojwyjlv",
+                    "partner": "_takezo",
+                    "post_id": "1smnvml",
+                    "timestamp": 1777920147
+                },
+                {
+                    "comment_id": "ongy4jz",
+                    "partner": "gartogg35",
+                    "post_id": "1tb4ymp",
+                    "timestamp": 1779560655
+                },
+                {
+                    "comment_id": "orxdtk8",
+                    "partner": "bluefire612",
+                    "post_id": "1u36rux",
+                    "timestamp": 1781614688
+                },
+                {
+                    "comment_id": "p6w60mn",
+                    "partner": "gartogg35",
+                    "post_id": "1vsqgar",
+                    "timestamp": 1788142449
                 }
             ]
         },
         "chinaronald": {
             "legacy_count": 1,
             "transactions": []
+        },
+        "chocolate_babka_": {
+            "transactions": [
+                {
+                    "comment_id": "ow3zuo3",
+                    "partner": "gartogg35",
+                    "post_id": "1tb4ymp",
+                    "timestamp": 1783441304
+                }
+            ]
         },
         "chonkachu_i_choose_u": {
             "legacy_count": 20,
@@ -606,6 +1056,18 @@
                     "partner": "tayobee",
                     "post_id": "1fuy8ya",
                     "timestamp": 1728691145
+                },
+                {
+                    "comment_id": "p3aw7ko",
+                    "partner": "gartogg35",
+                    "post_id": "1vgmyt7",
+                    "timestamp": 1786672861
+                },
+                {
+                    "comment_id": "pe40fg1",
+                    "partner": "treborsawi",
+                    "post_id": "1wm05ht",
+                    "timestamp": 1791241420
                 }
             ]
         },
@@ -656,6 +1118,16 @@
                     "partner": "strikerxvi",
                     "post_id": "1fia7a0",
                     "timestamp": 1727714098
+                }
+            ]
+        },
+        "cptsnydezombie": {
+            "transactions": [
+                {
+                    "comment_id": "p1hpwt0",
+                    "partner": "thechronictrader",
+                    "post_id": "1v6lwjq",
+                    "timestamp": 1785803647
                 }
             ]
         },
@@ -715,6 +1187,28 @@
                     "partner": "fuzzypurplething",
                     "post_id": "1h32hpr",
                     "timestamp": 1733640279
+                },
+                {
+                    "comment_id": "mcpzbzq",
+                    "partner": "pkmntcgtradeguy",
+                    "post_id": "1if1mk6",
+                    "timestamp": 1739544311
+                },
+                {
+                    "comment_id": "mg9pt4l",
+                    "partner": "jayaspargus",
+                    "post_id": "1iuagix",
+                    "timestamp": 1741237692
+                }
+            ]
+        },
+        "deleted-name": {
+            "transactions": [
+                {
+                    "comment_id": "pe5ddkh",
+                    "partner": "investigatorno2277",
+                    "post_id": "1wqdzq6",
+                    "timestamp": 1791285054
                 }
             ]
         },
@@ -817,6 +1311,130 @@
                     "partner": "gartogg35",
                     "post_id": "1gqrhug",
                     "timestamp": 1732927116
+                },
+                {
+                    "comment_id": "m0wiqqj",
+                    "partner": "jayaspargus",
+                    "post_id": "1h0vvay",
+                    "timestamp": 1733882738
+                },
+                {
+                    "comment_id": "m1w97vc",
+                    "partner": "stevethepigeon",
+                    "post_id": "1h2xv64",
+                    "timestamp": 1734124992
+                },
+                {
+                    "comment_id": "m3j1yx3",
+                    "partner": "bigchungusxdfunny",
+                    "post_id": "1hgload",
+                    "timestamp": 1735005117
+                },
+                {
+                    "comment_id": "m430dc1",
+                    "partner": "sentient-meatball",
+                    "post_id": "1hl1nf9",
+                    "timestamp": 1735331178
+                },
+                {
+                    "comment_id": "m6glj5e",
+                    "partner": "emeraldknight07",
+                    "post_id": "1hp8l9w",
+                    "timestamp": 1736571508
+                },
+                {
+                    "comment_id": "m7v02zm",
+                    "partner": "matt_kimball",
+                    "post_id": "1hw84ug",
+                    "timestamp": 1737236722
+                },
+                {
+                    "comment_id": "mdo1nfq",
+                    "partner": "round-bet-9552",
+                    "post_id": "1iexe7m",
+                    "timestamp": 1739996536
+                },
+                {
+                    "comment_id": "meu1vux",
+                    "partner": "nixongsp1992",
+                    "post_id": "1ipum5j",
+                    "timestamp": 1740551269
+                },
+                {
+                    "comment_id": "mfau7yl",
+                    "partner": "jayaspargus",
+                    "post_id": "1iuagix",
+                    "timestamp": 1740859223
+                },
+                {
+                    "comment_id": "mhslr4r",
+                    "partner": "nixongsp1992",
+                    "post_id": "1j3oh0v",
+                    "timestamp": 1741982532
+                },
+                {
+                    "comment_id": "mjjmt2q",
+                    "partner": "jdubrx",
+                    "post_id": "1jc6jb5",
+                    "timestamp": 1742851621
+                },
+                {
+                    "comment_id": "mjqyg7d",
+                    "partner": "jayaspargus",
+                    "post_id": "1jc6jb5",
+                    "timestamp": 1742947972
+                },
+                {
+                    "comment_id": "mzlu232",
+                    "partner": "fuzzypurplething",
+                    "post_id": "1l81m70",
+                    "timestamp": 1750808692
+                },
+                {
+                    "comment_id": "ndtxwni",
+                    "partner": "weezyxmtg",
+                    "post_id": "1n7mvvc",
+                    "timestamp": 1757696038
+                },
+                {
+                    "comment_id": "nl56xii",
+                    "partner": "unaffiliatedz",
+                    "post_id": "1o55ssr",
+                    "timestamp": 1761327343
+                },
+                {
+                    "comment_id": "o6vv6kb",
+                    "partner": "yourboijim37",
+                    "post_id": "1qkaao9",
+                    "timestamp": 1771814772
+                },
+                {
+                    "comment_id": "o75tl4n",
+                    "partner": "saiint909",
+                    "post_id": "1r8p2hj",
+                    "timestamp": 1771951899
+                },
+                {
+                    "comment_id": "o8sy0b1",
+                    "partner": "gartogg35",
+                    "post_id": "1rc3ip4",
+                    "timestamp": 1772730535
+                }
+            ]
+        },
+        "disciplineevery5452": {
+            "transactions": [
+                {
+                    "comment_id": "mfwml42",
+                    "partner": "nixongsp1992",
+                    "post_id": "1ipum5j",
+                    "timestamp": 1741091888
+                },
+                {
+                    "comment_id": "mikgzaa",
+                    "partner": "nixongsp1992",
+                    "post_id": "1j3oh0v",
+                    "timestamp": 1742440976
                 }
             ]
         },
@@ -867,6 +1485,16 @@
                     "partner": "winkawak",
                     "post_id": "1eeo84w",
                     "timestamp": 1723558023
+                }
+            ]
+        },
+        "emeraldknight07": {
+            "transactions": [
+                {
+                    "comment_id": "m6glj5e",
+                    "partner": "dino_rabbit",
+                    "post_id": "1hp8l9w",
+                    "timestamp": 1736571508
                 }
             ]
         },
@@ -1105,6 +1733,84 @@
                     "partner": "strikerxvi",
                     "post_id": "1gfboz5",
                     "timestamp": 1731703856
+                },
+                {
+                    "comment_id": "m7xq875",
+                    "partner": "chewdizzle12",
+                    "post_id": "1hxs6e2",
+                    "timestamp": 1737269806
+                },
+                {
+                    "comment_id": "mb0b966",
+                    "partner": "beautifuleither1269",
+                    "post_id": "1hxs6e2",
+                    "timestamp": 1738710286
+                },
+                {
+                    "comment_id": "mf4qqou",
+                    "partner": "jayaspargus",
+                    "post_id": "1iuagix",
+                    "timestamp": 1740745530
+                },
+                {
+                    "comment_id": "mhmauua",
+                    "partner": "jayaspargus",
+                    "post_id": "1j828ww",
+                    "timestamp": 1741926075
+                },
+                {
+                    "comment_id": "ml982wl",
+                    "partner": "the-wandering-gamer",
+                    "post_id": "1jgw099",
+                    "timestamp": 1743710891
+                },
+                {
+                    "comment_id": "mo34fsm",
+                    "partner": "fuzzypurplething",
+                    "post_id": "1jxhr65",
+                    "timestamp": 1745166503
+                },
+                {
+                    "comment_id": "mrcp9il",
+                    "partner": "round-bet-9552",
+                    "post_id": "1kaf2jz",
+                    "timestamp": 1746761658
+                },
+                {
+                    "comment_id": "my7654h",
+                    "partner": "secret_agent89",
+                    "post_id": "1l4utev",
+                    "timestamp": 1750153725
+                },
+                {
+                    "comment_id": "nbelvz8",
+                    "partner": "fuzzypurplething",
+                    "post_id": "1mqf4b2",
+                    "timestamp": 1756510508
+                },
+                {
+                    "comment_id": "nf4j92x",
+                    "partner": "saiint909",
+                    "post_id": "1nc286g",
+                    "timestamp": 1758313903
+                },
+                {
+                    "comment_id": "njyr12k",
+                    "partner": "waylandsmeethers",
+                    "post_id": "1o34wg2",
+                    "timestamp": 1760707330
+                },
+                {
+                    "comment_id": "o24rfmy",
+                    "partner": "investigatorno2277",
+                    "post_id": "1qhpph2",
+                    "timestamp": 1769633925
+                },
+                {
+                    "comment_id": "o8ij5a4",
+                    "partner": "honest_ad_9169",
+                    "post_id": "1r2ig75",
+                    "timestamp": 1772892159
                 }
             ]
         },
@@ -1120,7 +1826,20 @@
         },
         "fardo805": {
             "legacy_count": 2,
-            "transactions": []
+            "transactions": [
+                {
+                    "comment_id": "n784mfr",
+                    "partner": "margente",
+                    "post_id": "1mcbjsy",
+                    "timestamp": 1754506153
+                },
+                {
+                    "comment_id": "p4c5bme",
+                    "partner": "unbridled_slinky",
+                    "post_id": "1vmmnog",
+                    "timestamp": 1787026709
+                }
+            ]
         },
         "fast_juice4660": {
             "transactions": [
@@ -1135,6 +1854,36 @@
                     "partner": "blue45",
                     "post_id": "1c6guum",
                     "timestamp": 1714003516
+                }
+            ]
+        },
+        "fenyur": {
+            "transactions": [
+                {
+                    "comment_id": "nc1bxwp",
+                    "partner": "gartogg35",
+                    "post_id": "1n1rv25",
+                    "timestamp": 1756863621
+                }
+            ]
+        },
+        "fokker09": {
+            "transactions": [
+                {
+                    "comment_id": "p1jhcpi",
+                    "partner": "tendies_always",
+                    "post_id": "1v89zze",
+                    "timestamp": 1785797224
+                }
+            ]
+        },
+        "fortheloveofbrew": {
+            "transactions": [
+                {
+                    "comment_id": "ootaoru",
+                    "partner": "gartogg35",
+                    "post_id": "1tb74jh",
+                    "timestamp": 1780168662
                 }
             ]
         },
@@ -1187,6 +1936,16 @@
                     "partner": "rascaldana",
                     "post_id": "1ekukv9",
                     "timestamp": 1724165392
+                }
+            ]
+        },
+        "fussell03": {
+            "transactions": [
+                {
+                    "comment_id": "p59ytyg",
+                    "partner": "unbridled_slinky",
+                    "post_id": "1vmmnog",
+                    "timestamp": 1787511675
                 }
             ]
         },
@@ -1264,6 +2023,84 @@
                     "partner": "decemberbabe",
                     "post_id": "1h32hpr",
                     "timestamp": 1733640279
+                },
+                {
+                    "comment_id": "m1aagjm",
+                    "partner": "secret_agent89",
+                    "post_id": "1h32hpr",
+                    "timestamp": 1733803386
+                },
+                {
+                    "comment_id": "m1aa9fx",
+                    "partner": "stevethepigeon",
+                    "post_id": "1h2xv64",
+                    "timestamp": 1733847851
+                },
+                {
+                    "comment_id": "m9jlrs4",
+                    "partner": "tothebandnamelist",
+                    "post_id": "1i3vgm3",
+                    "timestamp": 1738021040
+                },
+                {
+                    "comment_id": "m9quwm7",
+                    "partner": "chewdizzle12",
+                    "post_id": "1i3vgm3",
+                    "timestamp": 1738115407
+                },
+                {
+                    "comment_id": "m9w3ml1",
+                    "partner": "opening-bag-3956",
+                    "post_id": "1guhr7u",
+                    "timestamp": 1738184625
+                },
+                {
+                    "comment_id": "matjgo5",
+                    "partner": "round-bet-9552",
+                    "post_id": "1id5dzk",
+                    "timestamp": 1738623335
+                },
+                {
+                    "comment_id": "mo34fsm",
+                    "partner": "eziomarsden",
+                    "post_id": "1jxhr65",
+                    "timestamp": 1745166503
+                },
+                {
+                    "comment_id": "myc6562",
+                    "partner": "after-host-8189",
+                    "post_id": "1l81m70",
+                    "timestamp": 1750204131
+                },
+                {
+                    "comment_id": "mzlu232",
+                    "partner": "dino_rabbit",
+                    "post_id": "1l81m70",
+                    "timestamp": 1750808692
+                },
+                {
+                    "comment_id": "nbelvz8",
+                    "partner": "eziomarsden",
+                    "post_id": "1mqf4b2",
+                    "timestamp": 1756510508
+                },
+                {
+                    "comment_id": "newnn9i",
+                    "partner": "midgie128",
+                    "post_id": "1n66sb4",
+                    "timestamp": 1758210791
+                },
+                {
+                    "comment_id": "ni1jrcx",
+                    "partner": "babyfirehawk",
+                    "post_id": "1nost34",
+                    "timestamp": 1759765143
+                },
+                {
+                    "comment_id": "oz6b6r8",
+                    "partner": "behindthehype",
+                    "post_id": "1uz99ss",
+                    "timestamp": 1784765522
                 }
             ]
         },
@@ -1304,6 +2141,60 @@
                     "partner": "jayaspargus",
                     "post_id": "1h0vvay",
                     "timestamp": 1733369315
+                },
+                {
+                    "comment_id": "mevg4bc",
+                    "partner": "nixongsp1992",
+                    "post_id": "1ipum5j",
+                    "timestamp": 1740578089
+                },
+                {
+                    "comment_id": "micozxv",
+                    "partner": "callousparade",
+                    "post_id": "1j7a12a",
+                    "timestamp": 1742349629
+                },
+                {
+                    "comment_id": "mqsrizw",
+                    "partner": "round-bet-9552",
+                    "post_id": "1kaf2jz",
+                    "timestamp": 1746489439
+                },
+                {
+                    "comment_id": "ncgu25a",
+                    "partner": "gartogg35",
+                    "post_id": "1n1rv25",
+                    "timestamp": 1757030953
+                },
+                {
+                    "comment_id": "ng5gybl",
+                    "partner": "gartogg35",
+                    "post_id": "1nl8hbv",
+                    "timestamp": 1758817594
+                },
+                {
+                    "comment_id": "nh3qwa6",
+                    "partner": "relevant-ad-7195",
+                    "post_id": "1nr0aey",
+                    "timestamp": 1759278863
+                },
+                {
+                    "comment_id": "o7u2b9w",
+                    "partner": "gartogg35",
+                    "post_id": "1rc3ip4",
+                    "timestamp": 1772264876
+                },
+                {
+                    "comment_id": "opjxni1",
+                    "partner": "puckinfuppers",
+                    "post_id": "1tpo2il",
+                    "timestamp": 1780509295
+                },
+                {
+                    "comment_id": "p4qkpe6",
+                    "partner": "tendies_always",
+                    "post_id": "1v89zze",
+                    "timestamp": 1787189454
                 }
             ]
         },
@@ -1344,6 +2235,420 @@
                     "partner": "dino_rabbit",
                     "post_id": "1gqrhug",
                     "timestamp": 1732927116
+                },
+                {
+                    "comment_id": "m18s0rh",
+                    "partner": "tendies_always",
+                    "post_id": "1h5baka",
+                    "timestamp": 1733773818
+                },
+                {
+                    "comment_id": "m18rtqt",
+                    "partner": "jayaspargus",
+                    "post_id": "1h0vvay",
+                    "timestamp": 1733882507
+                },
+                {
+                    "comment_id": "m28vq91",
+                    "partner": "michaelbarnestwbg",
+                    "post_id": "1gm9jao",
+                    "timestamp": 1734305518
+                },
+                {
+                    "comment_id": "m3yy12q",
+                    "partner": "ouohyeahzz",
+                    "post_id": "1hfuc7f",
+                    "timestamp": 1735266870
+                },
+                {
+                    "comment_id": "m4j6us7",
+                    "partner": "callousparade",
+                    "post_id": "1hjhg4q",
+                    "timestamp": 1735572685
+                },
+                {
+                    "comment_id": "maegx9r",
+                    "partner": "professional-fact263",
+                    "post_id": "1ic8lsd",
+                    "timestamp": 1738456385
+                },
+                {
+                    "comment_id": "mmqpz0u",
+                    "partner": "jdubrx",
+                    "post_id": "1jpwi7t",
+                    "timestamp": 1744470879
+                },
+                {
+                    "comment_id": "mo0xo54",
+                    "partner": "op-po7",
+                    "post_id": "1jwzdcr",
+                    "timestamp": 1745114833
+                },
+                {
+                    "comment_id": "mrrv5of",
+                    "partner": "irishpride445",
+                    "post_id": "1kci0jl",
+                    "timestamp": 1747043408
+                },
+                {
+                    "comment_id": "n504ev8",
+                    "partner": "margente",
+                    "post_id": "1m3xu2d",
+                    "timestamp": 1753406132
+                },
+                {
+                    "comment_id": "n5cekwk",
+                    "partner": "tendies_always",
+                    "post_id": "1m3xu2d",
+                    "timestamp": 1753571700
+                },
+                {
+                    "comment_id": "n7nu3ar",
+                    "partner": "callousparade",
+                    "post_id": "1mhpb2y",
+                    "timestamp": 1754684383
+                },
+                {
+                    "comment_id": "n8d8y7j",
+                    "partner": "chewdizzle12",
+                    "post_id": "1mhogyq",
+                    "timestamp": 1755037000
+                },
+                {
+                    "comment_id": "na5eibd",
+                    "partner": "-_abc-",
+                    "post_id": "1mhogyq",
+                    "timestamp": 1755921779
+                },
+                {
+                    "comment_id": "nag3zsn",
+                    "partner": "professional-fact263",
+                    "post_id": "1mvo5fv",
+                    "timestamp": 1756061072
+                },
+                {
+                    "comment_id": "nc3ty3b",
+                    "partner": "allp1635",
+                    "post_id": "1n1rv25",
+                    "timestamp": 1756857625
+                },
+                {
+                    "comment_id": "nc1bxwp",
+                    "partner": "fenyur",
+                    "post_id": "1n1rv25",
+                    "timestamp": 1756863621
+                },
+                {
+                    "comment_id": "ncgu25a",
+                    "partner": "gamegear90",
+                    "post_id": "1n1rv25",
+                    "timestamp": 1757030953
+                },
+                {
+                    "comment_id": "nchowrh",
+                    "partner": "otherjh",
+                    "post_id": "1n1rv25",
+                    "timestamp": 1757041177
+                },
+                {
+                    "comment_id": "nd02nr3",
+                    "partner": "animeguru",
+                    "post_id": "1n56ot7",
+                    "timestamp": 1757290921
+                },
+                {
+                    "comment_id": "ncwrkcx",
+                    "partner": "saiint909",
+                    "post_id": "1n3e2eo",
+                    "timestamp": 1757361727
+                },
+                {
+                    "comment_id": "nd0yzxq",
+                    "partner": "opening-bag-3956",
+                    "post_id": "1n1rv25",
+                    "timestamp": 1757367439
+                },
+                {
+                    "comment_id": "ndwfuey",
+                    "partner": "babyfirehawk",
+                    "post_id": "1n1rv25",
+                    "timestamp": 1757717628
+                },
+                {
+                    "comment_id": "nfxrnd1",
+                    "partner": "maymillz",
+                    "post_id": "1nl8hbv",
+                    "timestamp": 1758717591
+                },
+                {
+                    "comment_id": "ng5gybl",
+                    "partner": "gamegear90",
+                    "post_id": "1nl8hbv",
+                    "timestamp": 1758817594
+                },
+                {
+                    "comment_id": "ngdvmfj",
+                    "partner": "atmostatux",
+                    "post_id": "1nl8hbv",
+                    "timestamp": 1758925471
+                },
+                {
+                    "comment_id": "ngv6u7x",
+                    "partner": "relevant-ad-7195",
+                    "post_id": "1nr0aey",
+                    "timestamp": 1759169095
+                },
+                {
+                    "comment_id": "o354v7j",
+                    "partner": "russjfox",
+                    "post_id": "1qj9hlf",
+                    "timestamp": 1770035177
+                },
+                {
+                    "comment_id": "o3kzoo3",
+                    "partner": "yourboijim37",
+                    "post_id": "1qdn7lp",
+                    "timestamp": 1770235888
+                },
+                {
+                    "comment_id": "o7u2b9w",
+                    "partner": "gamegear90",
+                    "post_id": "1rc3ip4",
+                    "timestamp": 1772264876
+                },
+                {
+                    "comment_id": "o7x4oth",
+                    "partner": "investigatorno2277",
+                    "post_id": "1rc3ip4",
+                    "timestamp": 1772303440
+                },
+                {
+                    "comment_id": "o8sy0b1",
+                    "partner": "dino_rabbit",
+                    "post_id": "1rc3ip4",
+                    "timestamp": 1772730535
+                },
+                {
+                    "comment_id": "o8voj7g",
+                    "partner": "ceej_miser",
+                    "post_id": "1rc3ip4",
+                    "timestamp": 1772757148
+                },
+                {
+                    "comment_id": "o9h9os0",
+                    "partner": "blizzzaga",
+                    "post_id": "1rh54o6",
+                    "timestamp": 1773060511
+                },
+                {
+                    "comment_id": "oadxiww",
+                    "partner": "investigatorno2277",
+                    "post_id": "1rh54o6",
+                    "timestamp": 1773488897
+                },
+                {
+                    "comment_id": "oc1gv4c",
+                    "partner": "xskyy",
+                    "post_id": "1rh54o6",
+                    "timestamp": 1774282669
+                },
+                {
+                    "comment_id": "ocuat4q",
+                    "partner": "mightyminx",
+                    "post_id": "1s0uric",
+                    "timestamp": 1774644856
+                },
+                {
+                    "comment_id": "oejb2u8",
+                    "partner": "nimbian",
+                    "post_id": "1rh54o6",
+                    "timestamp": 1775438416
+                },
+                {
+                    "comment_id": "oj6sbju",
+                    "partner": "krampuscampion",
+                    "post_id": "1svpmfc",
+                    "timestamp": 1777577616
+                },
+                {
+                    "comment_id": "ol9zmrv",
+                    "partner": "tacos_4life",
+                    "post_id": "1svpmfc",
+                    "timestamp": 1778543854
+                },
+                {
+                    "comment_id": "om15i9j",
+                    "partner": "saiint909",
+                    "post_id": "1tb93n0",
+                    "timestamp": 1778883760
+                },
+                {
+                    "comment_id": "oma2o2m",
+                    "partner": "this-combination-691",
+                    "post_id": "1tb4ymp",
+                    "timestamp": 1779035246
+                },
+                {
+                    "comment_id": "omj3njv",
+                    "partner": "babyfirehawk",
+                    "post_id": "1tb4ymp",
+                    "timestamp": 1779129824
+                },
+                {
+                    "comment_id": "omtkt9k",
+                    "partner": "tacos_4life",
+                    "post_id": "1tb4ymp",
+                    "timestamp": 1779274458
+                },
+                {
+                    "comment_id": "omy9n2l",
+                    "partner": "thechronictrader",
+                    "post_id": "1tb4ymp",
+                    "timestamp": 1779415286
+                },
+                {
+                    "comment_id": "ongy4jz",
+                    "partner": "chewdizzle12",
+                    "post_id": "1tb4ymp",
+                    "timestamp": 1779560655
+                },
+                {
+                    "comment_id": "oo72mqe",
+                    "partner": "krampuscampion",
+                    "post_id": "1tb4ymp",
+                    "timestamp": 1779898138
+                },
+                {
+                    "comment_id": "ootaoru",
+                    "partner": "fortheloveofbrew",
+                    "post_id": "1tb74jh",
+                    "timestamp": 1780168662
+                },
+                {
+                    "comment_id": "opz6638",
+                    "partner": "beenie509",
+                    "post_id": "1tttk1d",
+                    "timestamp": 1780694395
+                },
+                {
+                    "comment_id": "oqmgxrx",
+                    "partner": "sirdanke42",
+                    "post_id": "1tttk1d",
+                    "timestamp": 1781015252
+                },
+                {
+                    "comment_id": "oqpv365",
+                    "partner": "tacos_4life",
+                    "post_id": "1tttk1d",
+                    "timestamp": 1781039648
+                },
+                {
+                    "comment_id": "orwszas",
+                    "partner": "maibd",
+                    "post_id": "1tttk1d",
+                    "timestamp": 1781578141
+                },
+                {
+                    "comment_id": "ou2jec0",
+                    "partner": "blahblah123129",
+                    "post_id": "1ucyx56",
+                    "timestamp": 1782555739
+                },
+                {
+                    "comment_id": "oukc7qc",
+                    "partner": "atmostatux",
+                    "post_id": "1ucyx56",
+                    "timestamp": 1782762023
+                },
+                {
+                    "comment_id": "oumks7u",
+                    "partner": "mztredecim",
+                    "post_id": "1ucvs74",
+                    "timestamp": 1782859655
+                },
+                {
+                    "comment_id": "ouy7wa6",
+                    "partner": "pokemonpenguin",
+                    "post_id": "1ucyx56",
+                    "timestamp": 1782926868
+                },
+                {
+                    "comment_id": "ov7qzb6",
+                    "partner": "mnak_",
+                    "post_id": "1ugnuoa",
+                    "timestamp": 1783034307
+                },
+                {
+                    "comment_id": "ow3zuo3",
+                    "partner": "chocolate_babka_",
+                    "post_id": "1tb4ymp",
+                    "timestamp": 1783441304
+                },
+                {
+                    "comment_id": "owaqa8b",
+                    "partner": "jmoney003",
+                    "post_id": "1uj2lgr",
+                    "timestamp": 1783521858
+                },
+                {
+                    "comment_id": "ozmnmkx",
+                    "partner": "pokemonpenguin",
+                    "post_id": "1v3luxq",
+                    "timestamp": 1784957015
+                },
+                {
+                    "comment_id": "p0kenag",
+                    "partner": "iboyslick",
+                    "post_id": "1v3luxq",
+                    "timestamp": 1785366875
+                },
+                {
+                    "comment_id": "p2vfdmy",
+                    "partner": "tendies_always",
+                    "post_id": "1vgg38l",
+                    "timestamp": 1786388241
+                },
+                {
+                    "comment_id": "p3aw7ko",
+                    "partner": "cokediet222",
+                    "post_id": "1vgmyt7",
+                    "timestamp": 1786672861
+                },
+                {
+                    "comment_id": "p42ea89",
+                    "partner": "swizzle213",
+                    "post_id": "1vjqsvu",
+                    "timestamp": 1786911320
+                },
+                {
+                    "comment_id": "p6w62jg",
+                    "partner": "behindthehype",
+                    "post_id": "1vsqgar",
+                    "timestamp": 1788136403
+                },
+                {
+                    "comment_id": "p6w60mn",
+                    "partner": "chewdizzle12",
+                    "post_id": "1vsqgar",
+                    "timestamp": 1788142449
+                },
+                {
+                    "comment_id": "p766euv",
+                    "partner": "investigatorno2277",
+                    "post_id": "1vsqgar",
+                    "timestamp": 1788268933
+                },
+                {
+                    "comment_id": "pe2gu40",
+                    "partner": "maibd",
+                    "post_id": "1wu73m3",
+                    "timestamp": 1791226127
+                },
+                {
+                    "comment_id": "19t26u50owg78",
+                    "partner": "behindthehype",
+                    "post_id": "1xy0tpy",
+                    "timestamp": 1795439163
                 }
             ]
         },
@@ -1426,6 +2731,28 @@
                     "partner": "stevethepigeon",
                     "post_id": "1guab7k",
                     "timestamp": 1732676492
+                },
+                {
+                    "comment_id": "m17j2y4",
+                    "partner": "michaelbarnestwbg",
+                    "post_id": "1gvtss1",
+                    "timestamp": 1733774434
+                }
+            ]
+        },
+        "gregdaniels81394": {
+            "transactions": [
+                {
+                    "comment_id": "njv7omj",
+                    "partner": "waylandsmeethers",
+                    "post_id": "1o34wg2",
+                    "timestamp": 1760665264
+                },
+                {
+                    "comment_id": "nlcnq0s",
+                    "partner": "ceej_miser",
+                    "post_id": "1o57qyv",
+                    "timestamp": 1761417864
                 }
             ]
         },
@@ -1443,6 +2770,34 @@
             "legacy_count": 1,
             "transactions": []
         },
+        "honest_ad_9169": {
+            "transactions": [
+                {
+                    "comment_id": "nt15rd6",
+                    "partner": "sir_trea",
+                    "post_id": "1pctcd3",
+                    "timestamp": 1765375295
+                },
+                {
+                    "comment_id": "nu8sqgn",
+                    "partner": "maymillz",
+                    "post_id": "1pctcd3",
+                    "timestamp": 1765847065
+                },
+                {
+                    "comment_id": "o94e513",
+                    "partner": "this-combination-691",
+                    "post_id": "1r2ig75",
+                    "timestamp": 1772884458
+                },
+                {
+                    "comment_id": "o8ij5a4",
+                    "partner": "eziomarsden",
+                    "post_id": "1r2ig75",
+                    "timestamp": 1772892159
+                }
+            ]
+        },
         "housedraagnaj": {
             "transactions": [
                 {
@@ -1457,6 +2812,22 @@
             "legacy_count": 1,
             "transactions": []
         },
+        "iboyslick": {
+            "transactions": [
+                {
+                    "comment_id": "oz6lk5q",
+                    "partner": "lunarianangel",
+                    "post_id": "1uzo8aj",
+                    "timestamp": 1784772088
+                },
+                {
+                    "comment_id": "p0kenag",
+                    "partner": "gartogg35",
+                    "post_id": "1v3luxq",
+                    "timestamp": 1785366875
+                }
+            ]
+        },
         "ibroin": {
             "legacy_count": 2,
             "transactions": []
@@ -1464,6 +2835,22 @@
         "ichabodhollow": {
             "legacy_count": 2,
             "transactions": []
+        },
+        "ideosinkrasee": {
+            "transactions": [
+                {
+                    "comment_id": "peqzjzf",
+                    "partner": "mztredecim",
+                    "post_id": "1ucvs74",
+                    "timestamp": 1791505255
+                },
+                {
+                    "comment_id": "19t7hh01lkzgk",
+                    "partner": "behindthehype",
+                    "post_id": "1xy034f",
+                    "timestamp": 1795700332
+                }
+            ]
         },
         "incara1010": {
             "transactions": [
@@ -1484,6 +2871,12 @@
                     "partner": "scarycolors",
                     "post_id": "1eviqbb",
                     "timestamp": 1725004887
+                },
+                {
+                    "comment_id": "m1gs4ay",
+                    "partner": "calionking",
+                    "post_id": "1h3kl96",
+                    "timestamp": 1733885714
                 }
             ]
         },
@@ -1578,6 +2971,100 @@
                     "partner": "eziomarsden",
                     "post_id": "1fr11m8",
                     "timestamp": 1728241722
+                },
+                {
+                    "comment_id": "o24rfmy",
+                    "partner": "eziomarsden",
+                    "post_id": "1qhpph2",
+                    "timestamp": 1769633925
+                },
+                {
+                    "comment_id": "o29o9ii",
+                    "partner": "maibd",
+                    "post_id": "1qhpph2",
+                    "timestamp": 1769824931
+                },
+                {
+                    "comment_id": "o33f8jk",
+                    "partner": "yourboijim37",
+                    "post_id": "1qdn7lp",
+                    "timestamp": 1770004600
+                },
+                {
+                    "comment_id": "o38js3r",
+                    "partner": "visitodd104",
+                    "post_id": "1py12m5",
+                    "timestamp": 1770075013
+                },
+                {
+                    "comment_id": "o4wmqjo",
+                    "partner": "chewdizzle12",
+                    "post_id": "1qhpph2",
+                    "timestamp": 1770935886
+                },
+                {
+                    "comment_id": "o7x4oth",
+                    "partner": "gartogg35",
+                    "post_id": "1rc3ip4",
+                    "timestamp": 1772303440
+                },
+                {
+                    "comment_id": "oadxiww",
+                    "partner": "gartogg35",
+                    "post_id": "1rh54o6",
+                    "timestamp": 1773488897
+                },
+                {
+                    "comment_id": "oady4xf",
+                    "partner": "saiint909",
+                    "post_id": "1r8p2hj",
+                    "timestamp": 1773489848
+                },
+                {
+                    "comment_id": "ohx6tgh",
+                    "partner": "_takezo",
+                    "post_id": "1smnvml",
+                    "timestamp": 1777320056
+                },
+                {
+                    "comment_id": "p1rxjrk",
+                    "partner": "tendies_always",
+                    "post_id": "1v89zze",
+                    "timestamp": 1785901428
+                },
+                {
+                    "comment_id": "p766euv",
+                    "partner": "gartogg35",
+                    "post_id": "1vsqgar",
+                    "timestamp": 1788268933
+                },
+                {
+                    "comment_id": "pe5ddkh",
+                    "partner": "deleted-name",
+                    "post_id": "1wqdzq6",
+                    "timestamp": 1791285054
+                }
+            ]
+        },
+        "irishpride445": {
+            "transactions": [
+                {
+                    "comment_id": "mrrv5of",
+                    "partner": "gartogg35",
+                    "post_id": "1kci0jl",
+                    "timestamp": 1747043408
+                },
+                {
+                    "comment_id": "ovj2dtm",
+                    "partner": "obidab",
+                    "post_id": "1trzr2n",
+                    "timestamp": 1783196366
+                },
+                {
+                    "comment_id": "owszu9j",
+                    "partner": "obidab",
+                    "post_id": "1umaqa0",
+                    "timestamp": 1783769234
                 }
             ]
         },
@@ -1606,6 +3093,12 @@
                     "partner": "signiference",
                     "post_id": "1d8f16t",
                     "timestamp": 1718237362
+                },
+                {
+                    "comment_id": "mjnd0no",
+                    "partner": "relevant-ad-7195",
+                    "post_id": "1jdd63j",
+                    "timestamp": 1742926283
                 }
             ]
         },
@@ -1664,6 +3157,116 @@
                     "partner": "gamegear90",
                     "post_id": "1h0vvay",
                     "timestamp": 1733369315
+                },
+                {
+                    "comment_id": "m18rtqt",
+                    "partner": "gartogg35",
+                    "post_id": "1h0vvay",
+                    "timestamp": 1733882507
+                },
+                {
+                    "comment_id": "m0wiqqj",
+                    "partner": "dino_rabbit",
+                    "post_id": "1h0vvay",
+                    "timestamp": 1733882738
+                },
+                {
+                    "comment_id": "memxz71",
+                    "partner": "theyear1989",
+                    "post_id": "1iuagix",
+                    "timestamp": 1740454026
+                },
+                {
+                    "comment_id": "mf4qqou",
+                    "partner": "eziomarsden",
+                    "post_id": "1iuagix",
+                    "timestamp": 1740745530
+                },
+                {
+                    "comment_id": "mfau7yl",
+                    "partner": "dino_rabbit",
+                    "post_id": "1iuagix",
+                    "timestamp": 1740859223
+                },
+                {
+                    "comment_id": "mg9pt4l",
+                    "partner": "decemberbabe",
+                    "post_id": "1iuagix",
+                    "timestamp": 1741237692
+                },
+                {
+                    "comment_id": "mhmauua",
+                    "partner": "eziomarsden",
+                    "post_id": "1j828ww",
+                    "timestamp": 1741926075
+                },
+                {
+                    "comment_id": "mjqyg7d",
+                    "partner": "dino_rabbit",
+                    "post_id": "1jc6jb5",
+                    "timestamp": 1742947972
+                },
+                {
+                    "comment_id": "mnu315a",
+                    "partner": "op-po7",
+                    "post_id": "1jwzdcr",
+                    "timestamp": 1745015416
+                },
+                {
+                    "comment_id": "mu18nsk",
+                    "partner": "makobjorn",
+                    "post_id": "1kpkqdw",
+                    "timestamp": 1748112405
+                }
+            ]
+        },
+        "jazzlike_base_1443": {
+            "transactions": [
+                {
+                    "comment_id": "mjd2itt",
+                    "partner": "this_bicycle_7153",
+                    "post_id": "1i2zq1s",
+                    "timestamp": 1742760757
+                },
+                {
+                    "comment_id": "mk800xk",
+                    "partner": "azneggrolls",
+                    "post_id": "1ji8u3h",
+                    "timestamp": 1743193846
+                }
+            ]
+        },
+        "jdubrx": {
+            "transactions": [
+                {
+                    "comment_id": "mhc38qs",
+                    "partner": "nixongsp1992",
+                    "post_id": "1j3oh0v",
+                    "timestamp": 1741791567
+                },
+                {
+                    "comment_id": "migf942",
+                    "partner": "round-bet-9552",
+                    "post_id": "1j919dl",
+                    "timestamp": 1742319651
+                },
+                {
+                    "comment_id": "mjjmt2q",
+                    "partner": "dino_rabbit",
+                    "post_id": "1jc6jb5",
+                    "timestamp": 1742851621
+                },
+                {
+                    "comment_id": "mkse8ls",
+                    "partner": "pjvedder89",
+                    "post_id": "1jjw1jj",
+                    "timestamp": 1743473790
+                },
+                {
+                    "comment_id": "mmqpz0u",
+                    "partner": "gartogg35",
+                    "post_id": "1jpwi7t",
+                    "timestamp": 1744470879
                 }
             ]
         },
@@ -1674,6 +3277,24 @@
                     "partner": "dino_rabbit",
                     "post_id": "1gfpuxv",
                     "timestamp": 1730766195
+                },
+                {
+                    "comment_id": "n5mz07e",
+                    "partner": "margente",
+                    "post_id": "1m7byok",
+                    "timestamp": 1753840932
+                },
+                {
+                    "comment_id": "osug7lk",
+                    "partner": "silvercoatinvestor",
+                    "post_id": "1u6ud3w",
+                    "timestamp": 1782046568
+                },
+                {
+                    "comment_id": "ov95wdr",
+                    "partner": "pokemonpenguin",
+                    "post_id": "1uhxih4",
+                    "timestamp": 1783053130
                 }
             ]
         },
@@ -1698,6 +3319,28 @@
                     "partner": "pokemonpenguin",
                     "post_id": "1bgicb9",
                     "timestamp": 1711236448
+                }
+            ]
+        },
+        "jmoney003": {
+            "transactions": [
+                {
+                    "comment_id": "ovj0gjg",
+                    "partner": "atmostatux",
+                    "post_id": "1uj2lgr",
+                    "timestamp": 1783182853
+                },
+                {
+                    "comment_id": "owaqa8b",
+                    "partner": "gartogg35",
+                    "post_id": "1uj2lgr",
+                    "timestamp": 1783521858
+                },
+                {
+                    "comment_id": "oxzm3l8",
+                    "partner": "pepper2moss",
+                    "post_id": "1uj2lgr",
+                    "timestamp": 1784244875
                 }
             ]
         },
@@ -1824,6 +3467,32 @@
             "legacy_count": 1,
             "transactions": []
         },
+        "koroket": {
+            "transactions": [
+                {
+                    "comment_id": "me9gouv",
+                    "partner": "pokemonpenguin",
+                    "post_id": "1isxnr4",
+                    "timestamp": 1740272626
+                }
+            ]
+        },
+        "krampuscampion": {
+            "transactions": [
+                {
+                    "comment_id": "oj6sbju",
+                    "partner": "gartogg35",
+                    "post_id": "1svpmfc",
+                    "timestamp": 1777577616
+                },
+                {
+                    "comment_id": "oo72mqe",
+                    "partner": "gartogg35",
+                    "post_id": "1tb4ymp",
+                    "timestamp": 1779898138
+                }
+            ]
+        },
         "kyleiceflame": {
             "legacy_count": 1,
             "transactions": []
@@ -1863,6 +3532,16 @@
             "legacy_count": 1,
             "transactions": []
         },
+        "lunarianangel": {
+            "transactions": [
+                {
+                    "comment_id": "oz6lk5q",
+                    "partner": "iboyslick",
+                    "post_id": "1uzo8aj",
+                    "timestamp": 1784772088
+                }
+            ]
+        },
         "lunarman1000": {
             "legacy_count": 3,
             "transactions": []
@@ -1890,6 +3569,134 @@
                     "partner": "winkawak",
                     "post_id": "1f6m29s",
                     "timestamp": 1726797620
+                },
+                {
+                    "comment_id": "na3bkxp",
+                    "partner": "margente",
+                    "post_id": "1mq2l8w",
+                    "timestamp": 1755877715
+                },
+                {
+                    "comment_id": "o29ogx7",
+                    "partner": "namoiram70",
+                    "post_id": "1qeza1q",
+                    "timestamp": 1769627658
+                },
+                {
+                    "comment_id": "o29o9ii",
+                    "partner": "investigatorno2277",
+                    "post_id": "1qhpph2",
+                    "timestamp": 1769824931
+                },
+                {
+                    "comment_id": "orwszas",
+                    "partner": "gartogg35",
+                    "post_id": "1tttk1d",
+                    "timestamp": 1781578141
+                },
+                {
+                    "comment_id": "pe2gu40",
+                    "partner": "gartogg35",
+                    "post_id": "1wu73m3",
+                    "timestamp": 1791226127
+                }
+            ]
+        },
+        "makobjorn": {
+            "transactions": [
+                {
+                    "comment_id": "mrzwutg",
+                    "partner": "vegitololz",
+                    "post_id": "1kh5hgl",
+                    "timestamp": 1747091342
+                },
+                {
+                    "comment_id": "mrzwpbj",
+                    "partner": "sirrub90",
+                    "post_id": "1kh5hgl",
+                    "timestamp": 1747091837
+                },
+                {
+                    "comment_id": "mry1pi2",
+                    "partner": "slaptac",
+                    "post_id": "1kh5hgl",
+                    "timestamp": 1747166498
+                },
+                {
+                    "comment_id": "mu18nsk",
+                    "partner": "jayaspargus",
+                    "post_id": "1kpkqdw",
+                    "timestamp": 1748112405
+                },
+                {
+                    "comment_id": "n3oy7pk",
+                    "partner": "weezyxmtg",
+                    "post_id": "1lwroya",
+                    "timestamp": 1752789053
+                },
+                {
+                    "comment_id": "nth3wun",
+                    "partner": "passable_",
+                    "post_id": "1pc9c6r",
+                    "timestamp": 1765465297
+                }
+            ]
+        },
+        "margente": {
+            "transactions": [
+                {
+                    "comment_id": "n504ev8",
+                    "partner": "gartogg35",
+                    "post_id": "1m3xu2d",
+                    "timestamp": 1753406132
+                },
+                {
+                    "comment_id": "n5mz3hv",
+                    "partner": "nazz4232",
+                    "post_id": "1m7byok",
+                    "timestamp": 1753819266
+                },
+                {
+                    "comment_id": "n5mz07e",
+                    "partner": "jec0003",
+                    "post_id": "1m7byok",
+                    "timestamp": 1753840932
+                },
+                {
+                    "comment_id": "n6j8w1o",
+                    "partner": "mightyminx",
+                    "post_id": "1m7byok",
+                    "timestamp": 1754294469
+                },
+                {
+                    "comment_id": "n6yrpj4",
+                    "partner": "allp1635",
+                    "post_id": "1mcbjsy",
+                    "timestamp": 1754353691
+                },
+                {
+                    "comment_id": "n784mfr",
+                    "partner": "fardo805",
+                    "post_id": "1mcbjsy",
+                    "timestamp": 1754506153
+                },
+                {
+                    "comment_id": "n8oqs9n",
+                    "partner": "swizzle213",
+                    "post_id": "1mcbjsy",
+                    "timestamp": 1755193754
+                },
+                {
+                    "comment_id": "n9lrlv0",
+                    "partner": "opening-bag-3956",
+                    "post_id": "1mcbjsy",
+                    "timestamp": 1755658235
+                },
+                {
+                    "comment_id": "na3bkxp",
+                    "partner": "maibd",
+                    "post_id": "1mq2l8w",
+                    "timestamp": 1755877715
                 }
             ]
         },
@@ -1903,6 +3710,34 @@
                 }
             ]
         },
+        "matt_kimball": {
+            "transactions": [
+                {
+                    "comment_id": "m7pnja4",
+                    "partner": "otherjh",
+                    "post_id": "1hw84ug",
+                    "timestamp": 1737159951
+                },
+                {
+                    "comment_id": "m7qm9wg",
+                    "partner": "swizzle213",
+                    "post_id": "1hw84ug",
+                    "timestamp": 1737167374
+                },
+                {
+                    "comment_id": "m7v02zm",
+                    "partner": "dino_rabbit",
+                    "post_id": "1hw84ug",
+                    "timestamp": 1737236722
+                },
+                {
+                    "comment_id": "og9j46k",
+                    "partner": "swizzle213",
+                    "post_id": "1se6m4x",
+                    "timestamp": 1776226073
+                }
+            ]
+        },
         "mavilar": {
             "transactions": [
                 {
@@ -1910,6 +3745,22 @@
                     "partner": "pokemonpenguin",
                     "post_id": "1bbu24d",
                     "timestamp": 1712541640
+                }
+            ]
+        },
+        "maymillz": {
+            "transactions": [
+                {
+                    "comment_id": "nfxrnd1",
+                    "partner": "gartogg35",
+                    "post_id": "1nl8hbv",
+                    "timestamp": 1758717591
+                },
+                {
+                    "comment_id": "nu8sqgn",
+                    "partner": "honest_ad_9169",
+                    "post_id": "1pctcd3",
+                    "timestamp": 1765847065
                 }
             ]
         },
@@ -1930,12 +3781,88 @@
                     "partner": "dino_rabbit",
                     "post_id": "1gm9jao",
                     "timestamp": 1732586434
+                },
+                {
+                    "comment_id": "m17j2y4",
+                    "partner": "gh0st07",
+                    "post_id": "1gvtss1",
+                    "timestamp": 1733774434
+                },
+                {
+                    "comment_id": "m28vq91",
+                    "partner": "gartogg35",
+                    "post_id": "1gm9jao",
+                    "timestamp": 1734305518
+                }
+            ]
+        },
+        "midgie128": {
+            "transactions": [
+                {
+                    "comment_id": "meexrcu",
+                    "partner": "nixongsp1992",
+                    "post_id": "1ipum5j",
+                    "timestamp": 1740352505
+                },
+                {
+                    "comment_id": "newnn9i",
+                    "partner": "fuzzypurplething",
+                    "post_id": "1n66sb4",
+                    "timestamp": 1758210791
+                }
+            ]
+        },
+        "mightyminx": {
+            "transactions": [
+                {
+                    "comment_id": "n6j8w1o",
+                    "partner": "margente",
+                    "post_id": "1m7byok",
+                    "timestamp": 1754294469
+                },
+                {
+                    "comment_id": "ocuat4q",
+                    "partner": "gartogg35",
+                    "post_id": "1s0uric",
+                    "timestamp": 1774644856
                 }
             ]
         },
         "mmil223": {
             "legacy_count": 1,
             "transactions": []
+        },
+        "mnak_": {
+            "transactions": [
+                {
+                    "comment_id": "ov7qzb6",
+                    "partner": "gartogg35",
+                    "post_id": "1ugnuoa",
+                    "timestamp": 1783034307
+                },
+                {
+                    "comment_id": "p3t2xsq",
+                    "partner": "_big_nerd",
+                    "post_id": "1ugnuoa",
+                    "timestamp": 1786800942
+                },
+                {
+                    "comment_id": "per4hdb",
+                    "partner": "mztredecim",
+                    "post_id": "1ugnuoa",
+                    "timestamp": 1791506640
+                }
+            ]
+        },
+        "mocking_danth": {
+            "transactions": [
+                {
+                    "comment_id": "mgfdh59",
+                    "partner": "swizzle213",
+                    "post_id": "1ivn8vt",
+                    "timestamp": 1741308441
+                }
+            ]
         },
         "momokayyy": {
             "transactions": [
@@ -2029,6 +3956,30 @@
                     "partner": "fuzzypurplething",
                     "post_id": "1fvzqtd",
                     "timestamp": 1729126705
+                },
+                {
+                    "comment_id": "mq3mpvr",
+                    "partner": "unaffiliatedz",
+                    "post_id": "1k31miq",
+                    "timestamp": 1746388924
+                },
+                {
+                    "comment_id": "oumks7u",
+                    "partner": "gartogg35",
+                    "post_id": "1ucvs74",
+                    "timestamp": 1782859655
+                },
+                {
+                    "comment_id": "peqzjzf",
+                    "partner": "ideosinkrasee",
+                    "post_id": "1ucvs74",
+                    "timestamp": 1791505255
+                },
+                {
+                    "comment_id": "per4hdb",
+                    "partner": "mnak_",
+                    "post_id": "1ugnuoa",
+                    "timestamp": 1791506640
                 }
             ]
         },
@@ -2085,12 +4036,34 @@
                     "partner": "thechronictrader",
                     "post_id": "1gf4ckj",
                     "timestamp": 1731284613
+                },
+                {
+                    "comment_id": "o29ogx7",
+                    "partner": "maibd",
+                    "post_id": "1qeza1q",
+                    "timestamp": 1769627658
                 }
             ]
         },
         "nashnoles": {
             "legacy_count": 1,
             "transactions": []
+        },
+        "nazz4232": {
+            "transactions": [
+                {
+                    "comment_id": "n5mz3hv",
+                    "partner": "margente",
+                    "post_id": "1m7byok",
+                    "timestamp": 1753819266
+                },
+                {
+                    "comment_id": "njgvpxd",
+                    "partner": "babyfirehawk",
+                    "post_id": "1nvd6xw",
+                    "timestamp": 1760475599
+                }
+            ]
         },
         "nigel2789": {
             "transactions": [
@@ -2123,6 +4096,22 @@
                     "partner": "strikerxvi",
                     "post_id": "1fktmxj",
                     "timestamp": 1727720822
+                }
+            ]
+        },
+        "nimbian": {
+            "transactions": [
+                {
+                    "comment_id": "oejb2u8",
+                    "partner": "gartogg35",
+                    "post_id": "1rh54o6",
+                    "timestamp": 1775438416
+                },
+                {
+                    "comment_id": "og0t3ij",
+                    "partner": "chewdizzle12",
+                    "post_id": "1s7syn9",
+                    "timestamp": 1776118036
                 }
             ]
         },
@@ -2188,6 +4177,132 @@
                     "partner": "thechronictrader",
                     "post_id": "1fuwr1q",
                     "timestamp": 1730242181
+                },
+                {
+                    "comment_id": "mcgu9tp",
+                    "partner": "round-bet-9552",
+                    "post_id": "1iexe7m",
+                    "timestamp": 1739409403
+                },
+                {
+                    "comment_id": "meexrcu",
+                    "partner": "midgie128",
+                    "post_id": "1ipum5j",
+                    "timestamp": 1740352505
+                },
+                {
+                    "comment_id": "meey2pm",
+                    "partner": "pchanx69",
+                    "post_id": "1ipum5j",
+                    "timestamp": 1740353457
+                },
+                {
+                    "comment_id": "meniean",
+                    "partner": "pokemonpenguin",
+                    "post_id": "1ipum5j",
+                    "timestamp": 1740464142
+                },
+                {
+                    "comment_id": "meu1vux",
+                    "partner": "dino_rabbit",
+                    "post_id": "1ipum5j",
+                    "timestamp": 1740551269
+                },
+                {
+                    "comment_id": "mevg4bc",
+                    "partner": "gamegear90",
+                    "post_id": "1ipum5j",
+                    "timestamp": 1740578089
+                },
+                {
+                    "comment_id": "mfwml42",
+                    "partner": "disciplineevery5452",
+                    "post_id": "1ipum5j",
+                    "timestamp": 1741091888
+                },
+                {
+                    "comment_id": "mhc38qs",
+                    "partner": "jdubrx",
+                    "post_id": "1j3oh0v",
+                    "timestamp": 1741791567
+                },
+                {
+                    "comment_id": "mhcbt9c",
+                    "partner": "rascaldana",
+                    "post_id": "1j3oh0v",
+                    "timestamp": 1741791585
+                },
+                {
+                    "comment_id": "mhslr4r",
+                    "partner": "dino_rabbit",
+                    "post_id": "1j3oh0v",
+                    "timestamp": 1741982532
+                },
+                {
+                    "comment_id": "mht00nw",
+                    "partner": "otherjh",
+                    "post_id": "1j3oh0v",
+                    "timestamp": 1741989260
+                },
+                {
+                    "comment_id": "mhy08sd",
+                    "partner": "suspicious-aerie9748",
+                    "post_id": "1j3oh0v",
+                    "timestamp": 1742111985
+                },
+                {
+                    "comment_id": "mikgzaa",
+                    "partner": "disciplineevery5452",
+                    "post_id": "1j3oh0v",
+                    "timestamp": 1742440976
+                },
+                {
+                    "comment_id": "mkqkgtp",
+                    "partner": "this_bicycle_7153",
+                    "post_id": "1ji7ppk",
+                    "timestamp": 1743453974
+                },
+                {
+                    "comment_id": "msdubja",
+                    "partner": "pyritaline",
+                    "post_id": "1kbxhfb",
+                    "timestamp": 1747331177
+                },
+                {
+                    "comment_id": "npg8tpd",
+                    "partner": "waylandsmeethers",
+                    "post_id": "1oiqdme",
+                    "timestamp": 1763467539
+                },
+                {
+                    "comment_id": "obe593y",
+                    "partner": "the_end616",
+                    "post_id": "1rq7f6u",
+                    "timestamp": 1774007498
+                },
+                {
+                    "comment_id": "obsma8s",
+                    "partner": "chewdizzle12",
+                    "post_id": "1rq7f6u",
+                    "timestamp": 1774202094
+                },
+                {
+                    "comment_id": "p06eg08",
+                    "partner": "chaoszerox",
+                    "post_id": "1v25eeu",
+                    "timestamp": 1785202121
+                },
+                {
+                    "comment_id": "p1kkpgn",
+                    "partner": "behindthehype",
+                    "post_id": "1v25eeu",
+                    "timestamp": 1785812963
+                },
+                {
+                    "comment_id": "p1kkjx2",
+                    "partner": "tendies_always",
+                    "post_id": "1v25eeu",
+                    "timestamp": 1785813110
                 }
             ]
         },
@@ -2207,6 +4322,62 @@
                 }
             ]
         },
+        "obidab": {
+            "transactions": [
+                {
+                    "comment_id": "ndv98xg",
+                    "partner": "sugammadex_please",
+                    "post_id": "1na3q2u",
+                    "timestamp": 1757705485
+                },
+                {
+                    "comment_id": "nfpsnah",
+                    "partner": "relevant-ad-7195",
+                    "post_id": "1nkfglv",
+                    "timestamp": 1758607171
+                },
+                {
+                    "comment_id": "ovj2dtm",
+                    "partner": "irishpride445",
+                    "post_id": "1trzr2n",
+                    "timestamp": 1783196366
+                },
+                {
+                    "comment_id": "owszu9j",
+                    "partner": "irishpride445",
+                    "post_id": "1umaqa0",
+                    "timestamp": 1783769234
+                }
+            ]
+        },
+        "onelengthiness5598": {
+            "transactions": [
+                {
+                    "comment_id": "mod3q9b",
+                    "partner": "allp1635",
+                    "post_id": "1jykkm4",
+                    "timestamp": 1745288096
+                },
+                {
+                    "comment_id": "mzzo3zj",
+                    "partner": "swizzle213",
+                    "post_id": "1l6qrxr",
+                    "timestamp": 1750992890
+                },
+                {
+                    "comment_id": "nv4u0sj",
+                    "partner": "the_end616",
+                    "post_id": "1pmmyog",
+                    "timestamp": 1766315427
+                },
+                {
+                    "comment_id": "oo2w8oi",
+                    "partner": "pepper2moss",
+                    "post_id": "1t9kya7",
+                    "timestamp": 1779976867
+                }
+            ]
+        },
         "onetomatoleaf": {
             "transactions": [
                 {
@@ -2217,9 +4388,156 @@
                 }
             ]
         },
+        "op-po7": {
+            "transactions": [
+                {
+                    "comment_id": "mnu315a",
+                    "partner": "jayaspargus",
+                    "post_id": "1jwzdcr",
+                    "timestamp": 1745015416
+                },
+                {
+                    "comment_id": "mo0xbgw",
+                    "partner": "swizzle213",
+                    "post_id": "1jwzdcr",
+                    "timestamp": 1745114728
+                },
+                {
+                    "comment_id": "mo0xo54",
+                    "partner": "gartogg35",
+                    "post_id": "1jwzdcr",
+                    "timestamp": 1745114833
+                }
+            ]
+        },
+        "opening-bag-3956": {
+            "transactions": [
+                {
+                    "comment_id": "m9w3ml1",
+                    "partner": "fuzzypurplething",
+                    "post_id": "1guhr7u",
+                    "timestamp": 1738184625
+                },
+                {
+                    "comment_id": "n9lrlv0",
+                    "partner": "margente",
+                    "post_id": "1mcbjsy",
+                    "timestamp": 1755658235
+                },
+                {
+                    "comment_id": "nd0yzxq",
+                    "partner": "gartogg35",
+                    "post_id": "1n1rv25",
+                    "timestamp": 1757367439
+                }
+            ]
+        },
+        "ordinarydro": {
+            "transactions": [
+                {
+                    "comment_id": "n1wwlkm",
+                    "partner": "sirrub90",
+                    "post_id": "1l6j6dv",
+                    "timestamp": 1751940211
+                }
+            ]
+        },
+        "otherjh": {
+            "transactions": [
+                {
+                    "comment_id": "m7pnja4",
+                    "partner": "matt_kimball",
+                    "post_id": "1hw84ug",
+                    "timestamp": 1737159951
+                },
+                {
+                    "comment_id": "me2vcmh",
+                    "partner": "round-bet-9552",
+                    "post_id": "1iexe7m",
+                    "timestamp": 1740184471
+                },
+                {
+                    "comment_id": "mht00nw",
+                    "partner": "nixongsp1992",
+                    "post_id": "1j3oh0v",
+                    "timestamp": 1741989260
+                },
+                {
+                    "comment_id": "mipp8v7",
+                    "partner": "round-bet-9552",
+                    "post_id": "1j919dl",
+                    "timestamp": 1742472287
+                },
+                {
+                    "comment_id": "nchowrh",
+                    "partner": "gartogg35",
+                    "post_id": "1n1rv25",
+                    "timestamp": 1757041177
+                }
+            ]
+        },
+        "ouohyeahzz": {
+            "transactions": [
+                {
+                    "comment_id": "m3yy12q",
+                    "partner": "gartogg35",
+                    "post_id": "1hfuc7f",
+                    "timestamp": 1735266870
+                }
+            ]
+        },
+        "p0staldave": {
+            "transactions": [
+                {
+                    "comment_id": "ot2hys3",
+                    "partner": "bluefire612",
+                    "post_id": "1u36rux",
+                    "timestamp": 1782104774
+                }
+            ]
+        },
+        "passable_": {
+            "transactions": [
+                {
+                    "comment_id": "nth3wun",
+                    "partner": "makobjorn",
+                    "post_id": "1pc9c6r",
+                    "timestamp": 1765465297
+                }
+            ]
+        },
+        "pchanx69": {
+            "transactions": [
+                {
+                    "comment_id": "meey2pm",
+                    "partner": "nixongsp1992",
+                    "post_id": "1ipum5j",
+                    "timestamp": 1740353457
+                }
+            ]
+        },
         "pepper2moss": {
             "legacy_count": 1,
-            "transactions": []
+            "transactions": [
+                {
+                    "comment_id": "oi9m7it",
+                    "partner": "_takezo",
+                    "post_id": "1smnvml",
+                    "timestamp": 1777153093
+                },
+                {
+                    "comment_id": "oo2w8oi",
+                    "partner": "onelengthiness5598",
+                    "post_id": "1t9kya7",
+                    "timestamp": 1779976867
+                },
+                {
+                    "comment_id": "oxzm3l8",
+                    "partner": "jmoney003",
+                    "post_id": "1uj2lgr",
+                    "timestamp": 1784244875
+                }
+            ]
         },
         "phdextreme": {
             "legacy_count": 2,
@@ -2242,6 +4560,18 @@
                     "partner": "rebatwa2",
                     "post_id": "1b60bob",
                     "timestamp": 1711424530
+                },
+                {
+                    "comment_id": "mkmyhoe",
+                    "partner": "after-host-8189",
+                    "post_id": "1jjw1jj",
+                    "timestamp": 1743418816
+                },
+                {
+                    "comment_id": "mkse8ls",
+                    "partner": "jdubrx",
+                    "post_id": "1jjw1jj",
+                    "timestamp": 1743473790
                 }
             ]
         },
@@ -2330,6 +4660,12 @@
                     "partner": "dino_rabbit",
                     "post_id": "1gl3ixb",
                     "timestamp": 1731854190
+                },
+                {
+                    "comment_id": "mcpzbzq",
+                    "partner": "decemberbabe",
+                    "post_id": "1if1mk6",
+                    "timestamp": 1739544311
                 }
             ]
         },
@@ -2501,6 +4837,78 @@
                     "partner": "tree_lim",
                     "post_id": "1gldmph",
                     "timestamp": 1733169676
+                },
+                {
+                    "comment_id": "me9gouv",
+                    "partner": "koroket",
+                    "post_id": "1isxnr4",
+                    "timestamp": 1740272626
+                },
+                {
+                    "comment_id": "meniean",
+                    "partner": "nixongsp1992",
+                    "post_id": "1ipum5j",
+                    "timestamp": 1740464142
+                },
+                {
+                    "comment_id": "n2b1hgf",
+                    "partner": "weezyxmtg",
+                    "post_id": "1lpy0rt",
+                    "timestamp": 1752120953
+                },
+                {
+                    "comment_id": "nyntxzw",
+                    "partner": "visitodd104",
+                    "post_id": "1py12m5",
+                    "timestamp": 1767995997
+                },
+                {
+                    "comment_id": "o0t82kk",
+                    "partner": "waylandsmeethers",
+                    "post_id": "1oiqdme",
+                    "timestamp": 1768997144
+                },
+                {
+                    "comment_id": "osvp2jl",
+                    "partner": "bluefire612",
+                    "post_id": "1u36rux",
+                    "timestamp": 1782012764
+                },
+                {
+                    "comment_id": "ouy7wa6",
+                    "partner": "gartogg35",
+                    "post_id": "1ucyx56",
+                    "timestamp": 1782926868
+                },
+                {
+                    "comment_id": "ov95wdr",
+                    "partner": "jec0003",
+                    "post_id": "1uhxih4",
+                    "timestamp": 1783053130
+                },
+                {
+                    "comment_id": "ow7vvtc",
+                    "partner": "rlopez2192",
+                    "post_id": "1ujc410",
+                    "timestamp": 1783480737
+                },
+                {
+                    "comment_id": "ozmnmkx",
+                    "partner": "gartogg35",
+                    "post_id": "1v3luxq",
+                    "timestamp": 1784957015
+                },
+                {
+                    "comment_id": "p2vf9m6",
+                    "partner": "tendies_always",
+                    "post_id": "1vgg38l",
+                    "timestamp": 1786586605
+                },
+                {
+                    "comment_id": "19u1e42xpea76",
+                    "partner": "bluefire612",
+                    "post_id": "1yejamm",
+                    "timestamp": 1797131361
                 }
             ]
         },
@@ -2566,6 +4974,46 @@
                     "partner": "silentquacker",
                     "post_id": "1frpahq",
                     "timestamp": 1729372146
+                },
+                {
+                    "comment_id": "maegx9r",
+                    "partner": "gartogg35",
+                    "post_id": "1ic8lsd",
+                    "timestamp": 1738456385
+                },
+                {
+                    "comment_id": "mt83klg",
+                    "partner": "swaggy_b",
+                    "post_id": "1kmkb9r",
+                    "timestamp": 1747717185
+                },
+                {
+                    "comment_id": "mtvi56m",
+                    "partner": "swizzle213",
+                    "post_id": "1kmkb9r",
+                    "timestamp": 1748023232
+                },
+                {
+                    "comment_id": "nag3zsn",
+                    "partner": "gartogg35",
+                    "post_id": "1mvo5fv",
+                    "timestamp": 1756061072
+                },
+                {
+                    "comment_id": "ngf49x7",
+                    "partner": "babyfirehawk",
+                    "post_id": "1nf409g",
+                    "timestamp": 1758942559
+                }
+            ]
+        },
+        "puckinfuppers": {
+            "transactions": [
+                {
+                    "comment_id": "opjxni1",
+                    "partner": "gamegear90",
+                    "post_id": "1tpo2il",
+                    "timestamp": 1780509295
                 }
             ]
         },
@@ -2576,6 +5024,32 @@
                     "partner": "scrub40ktactics",
                     "post_id": "1bzigx6",
                     "timestamp": 1715136218
+                }
+            ]
+        },
+        "pyritaline": {
+            "transactions": [
+                {
+                    "comment_id": "msdubja",
+                    "partner": "nixongsp1992",
+                    "post_id": "1kbxhfb",
+                    "timestamp": 1747331177
+                }
+            ]
+        },
+        "quiet_platypus_375": {
+            "transactions": [
+                {
+                    "comment_id": "pdwdus9",
+                    "partner": "swizzle213",
+                    "post_id": "1wrp43k",
+                    "timestamp": 1791210780
+                },
+                {
+                    "comment_id": "19srxlc0k7uxv",
+                    "partner": "swizzle213",
+                    "post_id": "1xprsz2",
+                    "timestamp": 1794932192
                 }
             ]
         },
@@ -2599,6 +5073,12 @@
                     "partner": "thickbottomcauldron",
                     "post_id": "1bm8w0w",
                     "timestamp": 1714932717
+                },
+                {
+                    "comment_id": "m42lgda",
+                    "partner": "tothebandnamelist",
+                    "post_id": "1h5pmul",
+                    "timestamp": 1735325411
                 }
             ]
         },
@@ -2845,6 +5325,18 @@
                     "partner": "furiouslybating",
                     "post_id": "1ekukv9",
                     "timestamp": 1724165392
+                },
+                {
+                    "comment_id": "m68newg",
+                    "partner": "chewdizzle12",
+                    "post_id": "1hp3ts4",
+                    "timestamp": 1736496953
+                },
+                {
+                    "comment_id": "mhcbt9c",
+                    "partner": "nixongsp1992",
+                    "post_id": "1j3oh0v",
+                    "timestamp": 1741791585
                 }
             ]
         },
@@ -2978,6 +5470,56 @@
                 }
             ]
         },
+        "redphoenixcollects": {
+            "transactions": [
+                {
+                    "comment_id": "pgmc58b",
+                    "partner": "unbridled_slinky",
+                    "post_id": "1wvbrh9",
+                    "timestamp": 1791952422
+                }
+            ]
+        },
+        "relevant-ad-7195": {
+            "transactions": [
+                {
+                    "comment_id": "mjnd0no",
+                    "partner": "jarmod",
+                    "post_id": "1jdd63j",
+                    "timestamp": 1742926283
+                },
+                {
+                    "comment_id": "nfpsnah",
+                    "partner": "obidab",
+                    "post_id": "1nkfglv",
+                    "timestamp": 1758607171
+                },
+                {
+                    "comment_id": "ngv6u7x",
+                    "partner": "gartogg35",
+                    "post_id": "1nr0aey",
+                    "timestamp": 1759169095
+                },
+                {
+                    "comment_id": "nh3qwa6",
+                    "partner": "gamegear90",
+                    "post_id": "1nr0aey",
+                    "timestamp": 1759278863
+                },
+                {
+                    "comment_id": "nl2sii3",
+                    "partner": "allp1635",
+                    "post_id": "1o6hl42",
+                    "timestamp": 1761278237
+                },
+                {
+                    "comment_id": "odmdvwn",
+                    "partner": "beenie509",
+                    "post_id": "1rp8qb4",
+                    "timestamp": 1775138524
+                }
+            ]
+        },
         "ringo1138": {
             "transactions": [
                 {
@@ -2991,6 +5533,148 @@
         "rjzendi": {
             "legacy_count": 1,
             "transactions": []
+        },
+        "rlopez2192": {
+            "transactions": [
+                {
+                    "comment_id": "ow03yuq",
+                    "partner": "behindthehype",
+                    "post_id": "1ujc410",
+                    "timestamp": 1783427020
+                },
+                {
+                    "comment_id": "ow7vvtc",
+                    "partner": "pokemonpenguin",
+                    "post_id": "1ujc410",
+                    "timestamp": 1783480737
+                }
+            ]
+        },
+        "round-bet-9552": {
+            "transactions": [
+                {
+                    "comment_id": "matjgo5",
+                    "partner": "fuzzypurplething",
+                    "post_id": "1id5dzk",
+                    "timestamp": 1738623335
+                },
+                {
+                    "comment_id": "mcgu9tp",
+                    "partner": "nixongsp1992",
+                    "post_id": "1iexe7m",
+                    "timestamp": 1739409403
+                },
+                {
+                    "comment_id": "mdiee67",
+                    "partner": "theyear1989",
+                    "post_id": "1inj2eq",
+                    "timestamp": 1739917546
+                },
+                {
+                    "comment_id": "mdo1nfq",
+                    "partner": "dino_rabbit",
+                    "post_id": "1iexe7m",
+                    "timestamp": 1739996536
+                },
+                {
+                    "comment_id": "me2vcmh",
+                    "partner": "otherjh",
+                    "post_id": "1iexe7m",
+                    "timestamp": 1740184471
+                },
+                {
+                    "comment_id": "migf942",
+                    "partner": "jdubrx",
+                    "post_id": "1j919dl",
+                    "timestamp": 1742319651
+                },
+                {
+                    "comment_id": "mintotc",
+                    "partner": "tothebandnamelist",
+                    "post_id": "1j919dl",
+                    "timestamp": 1742416214
+                },
+                {
+                    "comment_id": "mipp8v7",
+                    "partner": "otherjh",
+                    "post_id": "1j919dl",
+                    "timestamp": 1742472287
+                },
+                {
+                    "comment_id": "mql6c10",
+                    "partner": "the-wandering-gamer",
+                    "post_id": "1kaf2jz",
+                    "timestamp": 1746388610
+                },
+                {
+                    "comment_id": "mqsrizw",
+                    "partner": "gamegear90",
+                    "post_id": "1kaf2jz",
+                    "timestamp": 1746489439
+                },
+                {
+                    "comment_id": "mrcp9il",
+                    "partner": "eziomarsden",
+                    "post_id": "1kaf2jz",
+                    "timestamp": 1746761658
+                }
+            ]
+        },
+        "russjfox": {
+            "transactions": [
+                {
+                    "comment_id": "o354v7j",
+                    "partner": "gartogg35",
+                    "post_id": "1qj9hlf",
+                    "timestamp": 1770035177
+                }
+            ]
+        },
+        "saiint909": {
+            "transactions": [
+                {
+                    "comment_id": "ncwrkcx",
+                    "partner": "gartogg35",
+                    "post_id": "1n3e2eo",
+                    "timestamp": 1757361727
+                },
+                {
+                    "comment_id": "ne398fu",
+                    "partner": "sugammadex_please",
+                    "post_id": "1nc286g",
+                    "timestamp": 1757823398
+                },
+                {
+                    "comment_id": "nf4j92x",
+                    "partner": "eziomarsden",
+                    "post_id": "1nc286g",
+                    "timestamp": 1758313903
+                },
+                {
+                    "comment_id": "o75tl4n",
+                    "partner": "dino_rabbit",
+                    "post_id": "1r8p2hj",
+                    "timestamp": 1771951899
+                },
+                {
+                    "comment_id": "oady4xf",
+                    "partner": "investigatorno2277",
+                    "post_id": "1r8p2hj",
+                    "timestamp": 1773489848
+                },
+                {
+                    "comment_id": "om15i9j",
+                    "partner": "gartogg35",
+                    "post_id": "1tb93n0",
+                    "timestamp": 1778883760
+                },
+                {
+                    "comment_id": "om8308y",
+                    "partner": "tacos_4life",
+                    "post_id": "1tb93n0",
+                    "timestamp": 1778978344
+                }
+            ]
         },
         "samyks": {
             "transactions": [
@@ -3317,6 +6001,28 @@
                     "partner": "fuzzypurplething",
                     "post_id": "1gtn109",
                     "timestamp": 1732539971
+                },
+                {
+                    "comment_id": "m1aagjm",
+                    "partner": "fuzzypurplething",
+                    "post_id": "1h32hpr",
+                    "timestamp": 1733803386
+                },
+                {
+                    "comment_id": "my7654h",
+                    "partner": "eziomarsden",
+                    "post_id": "1l4utev",
+                    "timestamp": 1750153725
+                }
+            ]
+        },
+        "sentient-meatball": {
+            "transactions": [
+                {
+                    "comment_id": "m430dc1",
+                    "partner": "dino_rabbit",
+                    "post_id": "1hl1nf9",
+                    "timestamp": 1735331178
                 }
             ]
         },
@@ -3448,6 +6154,52 @@
                 }
             ]
         },
+        "silvercoatinvestor": {
+            "transactions": [
+                {
+                    "comment_id": "osug7lk",
+                    "partner": "jec0003",
+                    "post_id": "1u6ud3w",
+                    "timestamp": 1782046568
+                }
+            ]
+        },
+        "sir_trea": {
+            "transactions": [
+                {
+                    "comment_id": "nt15rd6",
+                    "partner": "honest_ad_9169",
+                    "post_id": "1pctcd3",
+                    "timestamp": 1765375295
+                }
+            ]
+        },
+        "sirdanke42": {
+            "transactions": [
+                {
+                    "comment_id": "oqmgxrx",
+                    "partner": "gartogg35",
+                    "post_id": "1tttk1d",
+                    "timestamp": 1781015252
+                }
+            ]
+        },
+        "sirrub90": {
+            "transactions": [
+                {
+                    "comment_id": "mrzwpbj",
+                    "partner": "makobjorn",
+                    "post_id": "1kh5hgl",
+                    "timestamp": 1747091837
+                },
+                {
+                    "comment_id": "n1wwlkm",
+                    "partner": "ordinarydro",
+                    "post_id": "1l6j6dv",
+                    "timestamp": 1751940211
+                }
+            ]
+        },
         "skippy4pres": {
             "transactions": [
                 {
@@ -3455,6 +6207,16 @@
                     "partner": "chewdizzle12",
                     "post_id": "1eumwh8",
                     "timestamp": 1725841060
+                }
+            ]
+        },
+        "slaptac": {
+            "transactions": [
+                {
+                    "comment_id": "mry1pi2",
+                    "partner": "makobjorn",
+                    "post_id": "1kh5hgl",
+                    "timestamp": 1747166498
                 }
             ]
         },
@@ -3483,6 +6245,16 @@
         "sperry023": {
             "legacy_count": 2,
             "transactions": []
+        },
+        "sporadicwalrus": {
+            "transactions": [
+                {
+                    "comment_id": "m29yp7l",
+                    "partner": "swizzle213",
+                    "post_id": "1h3h922",
+                    "timestamp": 1734381946
+                }
+            ]
         },
         "stevethepigeon": {
             "legacy_count": 10,
@@ -3516,6 +6288,18 @@
                     "partner": "allp1635",
                     "post_id": "1h2xv64",
                     "timestamp": 1733537819
+                },
+                {
+                    "comment_id": "m1aa9fx",
+                    "partner": "fuzzypurplething",
+                    "post_id": "1h2xv64",
+                    "timestamp": 1733847851
+                },
+                {
+                    "comment_id": "m1w97vc",
+                    "partner": "dino_rabbit",
+                    "post_id": "1h2xv64",
+                    "timestamp": 1734124992
                 }
             ]
         },
@@ -3667,6 +6451,48 @@
                 }
             ]
         },
+        "sugammadex_please": {
+            "transactions": [
+                {
+                    "comment_id": "ndv98xg",
+                    "partner": "obidab",
+                    "post_id": "1na3q2u",
+                    "timestamp": 1757705485
+                },
+                {
+                    "comment_id": "ne398fu",
+                    "partner": "saiint909",
+                    "post_id": "1nc286g",
+                    "timestamp": 1757823398
+                }
+            ]
+        },
+        "suspicious-aerie9748": {
+            "transactions": [
+                {
+                    "comment_id": "mhy08sd",
+                    "partner": "nixongsp1992",
+                    "post_id": "1j3oh0v",
+                    "timestamp": 1742111985
+                }
+            ]
+        },
+        "swaggy_b": {
+            "transactions": [
+                {
+                    "comment_id": "mqxc620",
+                    "partner": "callousparade",
+                    "post_id": "1k9849m",
+                    "timestamp": 1746561433
+                },
+                {
+                    "comment_id": "mt83klg",
+                    "partner": "professional-fact263",
+                    "post_id": "1kmkb9r",
+                    "timestamp": 1747717185
+                }
+            ]
+        },
         "swizzle213": {
             "legacy_count": 17,
             "transactions": [
@@ -3783,6 +6609,90 @@
                     "partner": "blayz22",
                     "post_id": "1gqpfvm",
                     "timestamp": 1732067350
+                },
+                {
+                    "comment_id": "m29yp7l",
+                    "partner": "sporadicwalrus",
+                    "post_id": "1h3h922",
+                    "timestamp": 1734381946
+                },
+                {
+                    "comment_id": "m7qm9wg",
+                    "partner": "matt_kimball",
+                    "post_id": "1hw84ug",
+                    "timestamp": 1737167374
+                },
+                {
+                    "comment_id": "mcfoedp",
+                    "partner": "tothebandnamelist",
+                    "post_id": "1ija2lq",
+                    "timestamp": 1739460980
+                },
+                {
+                    "comment_id": "mgfdh59",
+                    "partner": "mocking_danth",
+                    "post_id": "1ivn8vt",
+                    "timestamp": 1741308441
+                },
+                {
+                    "comment_id": "ml97z9q",
+                    "partner": "the-wandering-gamer",
+                    "post_id": "1jgw099",
+                    "timestamp": 1743710246
+                },
+                {
+                    "comment_id": "mo0xbgw",
+                    "partner": "op-po7",
+                    "post_id": "1jwzdcr",
+                    "timestamp": 1745114728
+                },
+                {
+                    "comment_id": "mtvi56m",
+                    "partner": "professional-fact263",
+                    "post_id": "1kmkb9r",
+                    "timestamp": 1748023232
+                },
+                {
+                    "comment_id": "mzzo3zj",
+                    "partner": "onelengthiness5598",
+                    "post_id": "1l6qrxr",
+                    "timestamp": 1750992890
+                },
+                {
+                    "comment_id": "n8oqs9n",
+                    "partner": "margente",
+                    "post_id": "1mcbjsy",
+                    "timestamp": 1755193754
+                },
+                {
+                    "comment_id": "og9j46k",
+                    "partner": "matt_kimball",
+                    "post_id": "1se6m4x",
+                    "timestamp": 1776226073
+                },
+                {
+                    "comment_id": "osyzem7",
+                    "partner": "bluefire612",
+                    "post_id": "1u36rux",
+                    "timestamp": 1782068400
+                },
+                {
+                    "comment_id": "p42ea89",
+                    "partner": "gartogg35",
+                    "post_id": "1vjqsvu",
+                    "timestamp": 1786911320
+                },
+                {
+                    "comment_id": "pdwdus9",
+                    "partner": "quiet_platypus_375",
+                    "post_id": "1wrp43k",
+                    "timestamp": 1791210780
+                },
+                {
+                    "comment_id": "19srxlc0k7uxv",
+                    "partner": "quiet_platypus_375",
+                    "post_id": "1xprsz2",
+                    "timestamp": 1794932192
                 }
             ]
         },
@@ -3793,6 +6703,34 @@
                     "partner": "secret_agent89",
                     "post_id": "1b1tfz4",
                     "timestamp": 1709848691
+                }
+            ]
+        },
+        "tacos_4life": {
+            "transactions": [
+                {
+                    "comment_id": "ol9zmrv",
+                    "partner": "gartogg35",
+                    "post_id": "1svpmfc",
+                    "timestamp": 1778543854
+                },
+                {
+                    "comment_id": "om8308y",
+                    "partner": "saiint909",
+                    "post_id": "1tb93n0",
+                    "timestamp": 1778978344
+                },
+                {
+                    "comment_id": "omtkt9k",
+                    "partner": "gartogg35",
+                    "post_id": "1tb4ymp",
+                    "timestamp": 1779274458
+                },
+                {
+                    "comment_id": "oqpv365",
+                    "partner": "gartogg35",
+                    "post_id": "1tttk1d",
+                    "timestamp": 1781039648
                 }
             ]
         },
@@ -3835,6 +6773,66 @@
                     "partner": "unaffiliatedz",
                     "post_id": "1ey7oj9",
                     "timestamp": 1726590405
+                },
+                {
+                    "comment_id": "m18s0rh",
+                    "partner": "gartogg35",
+                    "post_id": "1h5baka",
+                    "timestamp": 1733773818
+                },
+                {
+                    "comment_id": "n5cekwk",
+                    "partner": "gartogg35",
+                    "post_id": "1m3xu2d",
+                    "timestamp": 1753571700
+                },
+                {
+                    "comment_id": "oxb88hy",
+                    "partner": "behindthehype",
+                    "post_id": "1us7m1s",
+                    "timestamp": 1783964157
+                },
+                {
+                    "comment_id": "p0qv895",
+                    "partner": "beenie509",
+                    "post_id": "1v89zze",
+                    "timestamp": 1785444786
+                },
+                {
+                    "comment_id": "p1jhcpi",
+                    "partner": "fokker09",
+                    "post_id": "1v89zze",
+                    "timestamp": 1785797224
+                },
+                {
+                    "comment_id": "p1kkjx2",
+                    "partner": "nixongsp1992",
+                    "post_id": "1v25eeu",
+                    "timestamp": 1785813110
+                },
+                {
+                    "comment_id": "p1rxjrk",
+                    "partner": "investigatorno2277",
+                    "post_id": "1v89zze",
+                    "timestamp": 1785901428
+                },
+                {
+                    "comment_id": "p2vfdmy",
+                    "partner": "gartogg35",
+                    "post_id": "1vgg38l",
+                    "timestamp": 1786388241
+                },
+                {
+                    "comment_id": "p2vf9m6",
+                    "partner": "pokemonpenguin",
+                    "post_id": "1vgg38l",
+                    "timestamp": 1786586605
+                },
+                {
+                    "comment_id": "p4qkpe6",
+                    "partner": "gamegear90",
+                    "post_id": "1v89zze",
+                    "timestamp": 1787189454
                 }
             ]
         },
@@ -3858,6 +6856,44 @@
                 }
             ]
         },
+        "the-wandering-gamer": {
+            "transactions": [
+                {
+                    "comment_id": "ml97z9q",
+                    "partner": "swizzle213",
+                    "post_id": "1jgw099",
+                    "timestamp": 1743710246
+                },
+                {
+                    "comment_id": "ml982wl",
+                    "partner": "eziomarsden",
+                    "post_id": "1jgw099",
+                    "timestamp": 1743710891
+                },
+                {
+                    "comment_id": "mql6c10",
+                    "partner": "round-bet-9552",
+                    "post_id": "1kaf2jz",
+                    "timestamp": 1746388610
+                }
+            ]
+        },
+        "the_end616": {
+            "transactions": [
+                {
+                    "comment_id": "nv4u0sj",
+                    "partner": "onelengthiness5598",
+                    "post_id": "1pmmyog",
+                    "timestamp": 1766315427
+                },
+                {
+                    "comment_id": "obe593y",
+                    "partner": "nixongsp1992",
+                    "post_id": "1rq7f6u",
+                    "timestamp": 1774007498
+                }
+            ]
+        },
         "thechronictrader": {
             "transactions": [
                 {
@@ -3877,6 +6913,18 @@
                     "partner": "namoiram70",
                     "post_id": "1gf4ckj",
                     "timestamp": 1731284613
+                },
+                {
+                    "comment_id": "omy9n2l",
+                    "partner": "gartogg35",
+                    "post_id": "1tb4ymp",
+                    "timestamp": 1779415286
+                },
+                {
+                    "comment_id": "p1hpwt0",
+                    "partner": "cptsnydezombie",
+                    "post_id": "1v6lwjq",
+                    "timestamp": 1785803647
                 }
             ]
         },
@@ -3915,6 +6963,22 @@
                 }
             ]
         },
+        "theyear1989": {
+            "transactions": [
+                {
+                    "comment_id": "mdiee67",
+                    "partner": "round-bet-9552",
+                    "post_id": "1inj2eq",
+                    "timestamp": 1739917546
+                },
+                {
+                    "comment_id": "memxz71",
+                    "partner": "jayaspargus",
+                    "post_id": "1iuagix",
+                    "timestamp": 1740454026
+                }
+            ]
+        },
         "thi0711": {
             "legacy_count": 1,
             "transactions": []
@@ -3938,6 +7002,38 @@
                     "partner": "ragnartheliterate",
                     "post_id": "1dhxed0",
                     "timestamp": 1719518463
+                }
+            ]
+        },
+        "this-combination-691": {
+            "transactions": [
+                {
+                    "comment_id": "o94e513",
+                    "partner": "honest_ad_9169",
+                    "post_id": "1r2ig75",
+                    "timestamp": 1772884458
+                },
+                {
+                    "comment_id": "oma2o2m",
+                    "partner": "gartogg35",
+                    "post_id": "1tb4ymp",
+                    "timestamp": 1779035246
+                }
+            ]
+        },
+        "this_bicycle_7153": {
+            "transactions": [
+                {
+                    "comment_id": "mjd2itt",
+                    "partner": "jazzlike_base_1443",
+                    "post_id": "1i2zq1s",
+                    "timestamp": 1742760757
+                },
+                {
+                    "comment_id": "mkqkgtp",
+                    "partner": "nixongsp1992",
+                    "post_id": "1ji7ppk",
+                    "timestamp": 1743453974
                 }
             ]
         },
@@ -3976,6 +7072,40 @@
                     "partner": "decemberbabe",
                     "post_id": "1exwbyh",
                     "timestamp": 1725285664
+                },
+                {
+                    "comment_id": "m42lgda",
+                    "partner": "quokimbo",
+                    "post_id": "1h5pmul",
+                    "timestamp": 1735325411
+                },
+                {
+                    "comment_id": "m9jlrs4",
+                    "partner": "fuzzypurplething",
+                    "post_id": "1i3vgm3",
+                    "timestamp": 1738021040
+                },
+                {
+                    "comment_id": "mcfoedp",
+                    "partner": "swizzle213",
+                    "post_id": "1ija2lq",
+                    "timestamp": 1739460980
+                },
+                {
+                    "comment_id": "mintotc",
+                    "partner": "round-bet-9552",
+                    "post_id": "1j919dl",
+                    "timestamp": 1742416214
+                }
+            ]
+        },
+        "treborsawi": {
+            "transactions": [
+                {
+                    "comment_id": "pe40fg1",
+                    "partner": "cokediet222",
+                    "post_id": "1wm05ht",
+                    "timestamp": 1791241420
                 }
             ]
         },
@@ -4026,6 +7156,134 @@
                     "partner": "gartogg35",
                     "post_id": "1gofz1f",
                     "timestamp": 1731993044
+                },
+                {
+                    "comment_id": "mq3mpvr",
+                    "partner": "mztredecim",
+                    "post_id": "1k31miq",
+                    "timestamp": 1746388924
+                },
+                {
+                    "comment_id": "njvv88h",
+                    "partner": "allp1635",
+                    "post_id": "1o55ssr",
+                    "timestamp": 1760665498
+                },
+                {
+                    "comment_id": "nl56xii",
+                    "partner": "dino_rabbit",
+                    "post_id": "1o55ssr",
+                    "timestamp": 1761327343
+                },
+                {
+                    "comment_id": "ph081cg",
+                    "partner": "beenie509",
+                    "post_id": "1wlowrt",
+                    "timestamp": 1792114877
+                },
+                {
+                    "comment_id": "19th59ghhn0ed",
+                    "partner": "behindthehype",
+                    "post_id": "1xqmf99",
+                    "timestamp": 1796241681
+                }
+            ]
+        },
+        "unbridled_slinky": {
+            "transactions": [
+                {
+                    "comment_id": "p4c5bme",
+                    "partner": "fardo805",
+                    "post_id": "1vmmnog",
+                    "timestamp": 1787026709
+                },
+                {
+                    "comment_id": "p59ytyg",
+                    "partner": "fussell03",
+                    "post_id": "1vmmnog",
+                    "timestamp": 1787511675
+                },
+                {
+                    "comment_id": "pgmc58b",
+                    "partner": "redphoenixcollects",
+                    "post_id": "1wvbrh9",
+                    "timestamp": 1791952422
+                }
+            ]
+        },
+        "vegitololz": {
+            "transactions": [
+                {
+                    "comment_id": "mrzwutg",
+                    "partner": "makobjorn",
+                    "post_id": "1kh5hgl",
+                    "timestamp": 1747091342
+                }
+            ]
+        },
+        "visitodd104": {
+            "transactions": [
+                {
+                    "comment_id": "nyntxzw",
+                    "partner": "pokemonpenguin",
+                    "post_id": "1py12m5",
+                    "timestamp": 1767995997
+                },
+                {
+                    "comment_id": "o38js3r",
+                    "partner": "investigatorno2277",
+                    "post_id": "1py12m5",
+                    "timestamp": 1770075013
+                }
+            ]
+        },
+        "waylandsmeethers": {
+            "transactions": [
+                {
+                    "comment_id": "njv7omj",
+                    "partner": "gregdaniels81394",
+                    "post_id": "1o34wg2",
+                    "timestamp": 1760665264
+                },
+                {
+                    "comment_id": "njyr12k",
+                    "partner": "eziomarsden",
+                    "post_id": "1o34wg2",
+                    "timestamp": 1760707330
+                },
+                {
+                    "comment_id": "npg8tpd",
+                    "partner": "nixongsp1992",
+                    "post_id": "1oiqdme",
+                    "timestamp": 1763467539
+                },
+                {
+                    "comment_id": "o0t82kk",
+                    "partner": "pokemonpenguin",
+                    "post_id": "1oiqdme",
+                    "timestamp": 1768997144
+                }
+            ]
+        },
+        "weezyxmtg": {
+            "transactions": [
+                {
+                    "comment_id": "n2b1hgf",
+                    "partner": "pokemonpenguin",
+                    "post_id": "1lpy0rt",
+                    "timestamp": 1752120953
+                },
+                {
+                    "comment_id": "n3oy7pk",
+                    "partner": "makobjorn",
+                    "post_id": "1lwroya",
+                    "timestamp": 1752789053
+                },
+                {
+                    "comment_id": "ndtxwni",
+                    "partner": "dino_rabbit",
+                    "post_id": "1n7mvvc",
+                    "timestamp": 1757696038
                 }
             ]
         },
@@ -4112,6 +7370,12 @@
                     "partner": "eziomarsden",
                     "post_id": "1fup9zr",
                     "timestamp": 1728437095
+                },
+                {
+                    "comment_id": "oc1gv4c",
+                    "partner": "gartogg35",
+                    "post_id": "1rh54o6",
+                    "timestamp": 1774282669
                 }
             ]
         },
@@ -4123,6 +7387,44 @@
                     "partner": "housedraagnaj",
                     "post_id": "1d7a36i",
                     "timestamp": 1717782128
+                }
+            ]
+        },
+        "yourboijim37": {
+            "transactions": [
+                {
+                    "comment_id": "o33f8jk",
+                    "partner": "investigatorno2277",
+                    "post_id": "1qdn7lp",
+                    "timestamp": 1770004600
+                },
+                {
+                    "comment_id": "o3kzoo3",
+                    "partner": "gartogg35",
+                    "post_id": "1qdn7lp",
+                    "timestamp": 1770235888
+                },
+                {
+                    "comment_id": "o6vv6kb",
+                    "partner": "dino_rabbit",
+                    "post_id": "1qkaao9",
+                    "timestamp": 1771814772
+                },
+                {
+                    "comment_id": "o762acc",
+                    "partner": "blizzzaga",
+                    "post_id": "1qu05n3",
+                    "timestamp": 1772030154
+                }
+            ]
+        },
+        "ytotheellow": {
+            "transactions": [
+                {
+                    "comment_id": "nc4plzx",
+                    "partner": "ceej_miser",
+                    "post_id": "1mxmtpk",
+                    "timestamp": 1756869915
                 }
             ]
         },
