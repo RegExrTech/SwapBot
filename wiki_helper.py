@@ -16,7 +16,7 @@ def get_wiki_page(config, wiki_page_name):
 	try:
 		return config.subreddit_object.wiki[wiki_page_name]
 	except Exception as e:
-		print("Found error when trying to get wiki page for " + wiki_page_name + " - " + str(e))
+		print("Found error when trying to get wiki page https://www.reddit.com/r/" + config.subreddit_name + "/about/wiki/" + wiki_page_name + " - " + str(e))
 		# Transient error, assume no changes have been made
 		return None
 
@@ -29,11 +29,11 @@ def get_wiki_page_content(config_page, config, page_name):
 			create_wiki_page(config, config_page)
 			return config_page.content_md
 		except NotFound as e:
-			print("Found error when trying to create wiki page " + page_name + " - " + str(e))
+			print("Found error when trying to create wiki page https://www.reddit.com/r/" + config.subreddit_name + "/about/wiki/" + page_name + " - " + str(e))
 			# We likely don't have permissions, so just silently return
 			return ""
 	except Exception as e:
-		print("Found error when trying to get wiki page - " + page_name + " - " + str(e))
+		print("Found error when trying to get wiki page https://www.reddit.com/r/" + config.subreddit_name + "/about/wiki/" + page_name + " - " + str(e))
 		# Transient error, assume no changes have been made
 		return ""
 
