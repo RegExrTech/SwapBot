@@ -1,0 +1,355 @@
+{
+  "$schema": "https://developers.reddit.com/schema/config-file.v1.json",
+  "name": "swapbot",
+  "server": {
+    "dir": "dist/server",
+    "entry": "index.cjs"
+  },
+  "permissions": {
+    "redis": true,
+    "reddit": true,
+    "http": {
+      "enable": true,
+      "domains": ["discord.com", "cdn.discordapp.com"]
+    }
+  },
+  "triggers": {
+    "onCommentCreate": "/internal/triggers/on-comment-create",
+    "onAppInstall": "/internal/triggers/on-app-install",
+    "onAppUpgrade": "/internal/triggers/on-app-upgrade"
+  },
+  "scheduler": {
+    "tasks": {
+      "process-queues": {
+        "endpoint": "/internal/scheduler/process-queues",
+        "cron": "* * * * *"
+      },
+      "poll-inbox": {
+        "endpoint": "/internal/scheduler/poll-inbox",
+        "cron": "* * * * *"
+      },
+      "legacy-import": {
+        "endpoint": "/internal/scheduler/legacy-import"
+      }
+    }
+  },
+  "menu": {
+    "items": [
+      {
+        "label": "SwapBot: refresh a user's flair",
+        "description": "Recalculate a user's flair and wiki page",
+        "location": "subreddit",
+        "forUserType": "moderator",
+        "endpoint": "/internal/menu/refresh-flair"
+      },
+      {
+        "label": "SwapBot: process comments",
+        "description": "Handle comments SwapBot missed, from links to them",
+        "location": "subreddit",
+        "forUserType": "moderator",
+        "endpoint": "/internal/menu/process-comments"
+      },
+      {
+        "label": "SwapBot: add a confirmation manually",
+        "description": "SwapBot admins only: credit a user whose trade partner never replied ($add)",
+        "location": "subreddit",
+        "forUserType": "moderator",
+        "endpoint": "/internal/menu/add-confirmation"
+      },
+      {
+        "label": "SwapBot: add legacy confirmations",
+        "description": "SwapBot admins only: add 1-10 confirmations from before the bot existed ($batch)",
+        "location": "subreddit",
+        "forUserType": "moderator",
+        "endpoint": "/internal/menu/add-legacy"
+      },
+      {
+        "label": "SwapBot: transfer a user's history",
+        "description": "SwapBot admins only: move confirmations from an old account to a new one ($transfer)",
+        "location": "subreddit",
+        "forUserType": "moderator",
+        "endpoint": "/internal/menu/transfer-user"
+      },
+      {
+        "label": "SwapBot: refresh everyone's flair",
+        "description": "SwapBot admins only: recalculate the flair of everyone with confirmations here",
+        "location": "subreddit",
+        "forUserType": "moderator",
+        "endpoint": "/internal/menu/refresh-all-flair"
+      },
+      {
+        "label": "SwapBot: remove a user's history",
+        "description": "SwapBot admins only: delete every confirmation a user has here",
+        "location": "subreddit",
+        "forUserType": "moderator",
+        "endpoint": "/internal/menu/remove-user"
+      },
+      {
+        "label": "SwapBot: remove this confirmation",
+        "description": "SwapBot admins only: remove the confirmation started by this comment ($remove)",
+        "location": "comment",
+        "forUserType": "moderator",
+        "endpoint": "/internal/menu/remove-confirmation"
+      },
+      {
+        "label": "SwapBot: process this comment",
+        "description": "Handle a comment SwapBot missed, as if it had just been posted",
+        "location": "comment",
+        "forUserType": "moderator",
+        "endpoint": "/internal/menu/process-comment"
+      },
+      {
+        "label": "SwapBot: legacy data import",
+        "description": "r/RegExrSwapBot super admins only: import the legacy database or start processing",
+        "location": "subreddit",
+        "forUserType": "moderator",
+        "endpoint": "/internal/menu/legacy-import"
+      },
+      {
+        "label": "SwapBot: trusted subreddits",
+        "description": "r/RegExrSwapBot only: choose which subreddits may use SwapBot",
+        "location": "subreddit",
+        "forUserType": "moderator",
+        "endpoint": "/internal/menu/trusted-subreddits"
+      },
+      {
+        "label": "SwapBot: DM command admins",
+        "description": "r/RegExrSwapBot only: choose each subreddit's SwapBot admins (mod menu tools and $commands by DM)",
+        "location": "subreddit",
+        "forUserType": "moderator",
+        "endpoint": "/internal/menu/dm-admins"
+      },
+      {
+        "label": "SwapBot: Discord servers",
+        "description": "r/RegExrSwapBot only: link subreddits to their Discord servers",
+        "location": "subreddit",
+        "forUserType": "moderator",
+        "endpoint": "/internal/menu/discord-servers"
+      },
+      {
+        "label": "SwapBot: unlink a Discord account",
+        "description": "r/RegExrSwapBot only: unlink a Reddit account from its Discord account",
+        "location": "subreddit",
+        "forUserType": "moderator",
+        "endpoint": "/internal/menu/unlink-discord"
+      },
+      {
+        "label": "SwapBot: message subreddits",
+        "description": "r/RegExrSwapBot only: send a message to the mod teams of SwapBot subreddits",
+        "location": "subreddit",
+        "forUserType": "moderator",
+        "endpoint": "/internal/menu/announcement"
+      }
+    ]
+  },
+  "forms": {
+    "addConfirmationForm": "/internal/form/add-confirmation",
+    "addLegacyForm": "/internal/form/add-legacy",
+    "transferUserForm": "/internal/form/transfer-user",
+    "refreshFlairForm": "/internal/form/refresh-flair",
+    "removeUserForm": "/internal/form/remove-user",
+    "removeConfirmationForm": "/internal/form/remove-confirmation",
+    "processCommentsForm": "/internal/form/process-comments",
+    "legacyImportForm": "/internal/form/legacy-import",
+    "trustedSubredditsForm": "/internal/form/trusted-subreddits",
+    "dmAdminsForm": "/internal/form/dm-admins",
+    "discordServersForm": "/internal/form/discord-servers",
+    "unlinkDiscordForm": "/internal/form/unlink-discord",
+    "announcementForm": "/internal/form/announcement"
+  },
+  "settings": {
+    "global": {
+      "hubSubreddit": {
+        "type": "string",
+        "label": "Hub subreddit",
+        "helpText": "Subreddit that hosts the cross-subreddit overview wiki pages (wiki/confirmations/<user>). Install the app there too.",
+        "defaultValue": "RegExrSwapBot"
+      },
+      "superAdmins": {
+        "type": "string",
+        "label": "Super admins",
+        "helpText": "Comma-separated usernames that can run $commands on every subreddit without triggering modmail notifications.",
+        "defaultValue": "regexr"
+      },
+      "recentPartnerWindowHours": {
+        "type": "number",
+        "label": "Hours between confirmations with the same partner",
+        "helpText": "Two users cannot confirm with each other again (on any subreddit) until this many hours have passed.",
+        "defaultValue": 6
+      },
+      "ignoredBotUsernames": {
+        "type": "string",
+        "label": "Ignored bot usernames",
+        "helpText": "Comma-separated bot accounts that are never treated as a trade partner.",
+        "defaultValue": "digitalcodesellbot,uvtrade_bot,airsoftmarketbot,airsoftswapbot,c4c_bot,acamiibobot"
+      },
+      "trustedSubreddits": {
+        "type": "paragraph",
+        "label": "Trusted subreddits",
+        "helpText": "Comma or newline separated subreddits that may use SwapBot, in addition to the hub subreddit and the list hub moderators manage with the 'SwapBot: trusted subreddits' menu item. Other installations get a 'not authorized' reply.",
+        "defaultValue": ""
+      },
+      "discordBotToken": {
+        "type": "string",
+        "label": "Discord bot token",
+        "helpText": "Token of the Discord bot SwapBot uses on every Discord server (Discord developer portal > your application > Bot). Invite that bot to each server listed with the 'SwapBot: Discord servers' menu item on the hub.",
+        "isSecret": true
+      }
+    },
+    "subreddit": {
+      "enabled": {
+        "type": "boolean",
+        "label": "Enable SwapBot on this subreddit",
+        "helpText": "Turn off to stop confirming trades here (for example on the hub subreddit).",
+        "defaultValue": true
+      },
+      "flairWord": {
+        "type": "string",
+        "label": "Flair word",
+        "helpText": "Plural word shown after the count, e.g. Swaps, Trades or Sales. A trailing s is dropped for a count of 1.",
+        "defaultValue": "Swaps"
+      },
+      "modFlairWord": {
+        "type": "string",
+        "label": "Moderator flair text",
+        "helpText": "Extra text placed at the start of moderators' flair, e.g. Mod. Leave blank for none.",
+        "defaultValue": ""
+      },
+      "displayModCount": {
+        "type": "boolean",
+        "label": "Show the confirmation count in moderators' flair",
+        "defaultValue": true
+      },
+      "modFlairTemplate": {
+        "type": "string",
+        "label": "Moderator flair template ID",
+        "helpText": "Used together with the moderator flair text. Copy the ID from Mod Tools > User flair.",
+        "defaultValue": "",
+        "validationEndpoint": "/internal/settings/validate/flair-template"
+      },
+      "confirmationText": {
+        "type": "string",
+        "label": "Confirmation reply text",
+        "helpText": "First line of the bot's reply when a trade is confirmed.",
+        "defaultValue": "Added"
+      },
+      "flairThreshold": {
+        "type": "number",
+        "label": "Flair threshold",
+        "helpText": "Users need at least this many confirmations before the bot sets their flair or wiki page.",
+        "defaultValue": 0,
+        "validationEndpoint": "/internal/settings/validate/non-negative-number"
+      },
+      "postAgeThreshold": {
+        "type": "number",
+        "label": "Minimum post age (days)",
+        "helpText": "Confirmations made sooner than this many days after the post are rejected.",
+        "defaultValue": 0,
+        "validationEndpoint": "/internal/settings/validate/non-negative-number"
+      },
+      "flairTemplates": {
+        "type": "paragraph",
+        "label": "Flair templates by score",
+        "helpText": "One '<confirmations>: <flair template ID>' per line, e.g. '0: abc-123' and '50: def-456'. The highest threshold reached is used. Copy the IDs from Mod Tools > User flair.",
+        "defaultValue": "",
+        "validationEndpoint": "/internal/settings/validate/flair-templates"
+      },
+      "titles": {
+        "type": "paragraph",
+        "label": "Flair titles by score",
+        "helpText": "One '<confirmations>: <title>' per line, appended to the flair, e.g. '25: Trusted Trader'.",
+        "defaultValue": "",
+        "validationEndpoint": "/internal/settings/validate/threshold-map"
+      },
+      "ageTitles": {
+        "type": "paragraph",
+        "label": "Title prefixes by account age",
+        "helpText": "One '<account age in days>: <prefix>' per line, placed before the title, e.g. '365: Veteran'.",
+        "defaultValue": "",
+        "validationEndpoint": "/internal/settings/validate/threshold-map"
+      },
+      "titleBlackList": {
+        "type": "string",
+        "label": "Blocked post words",
+        "helpText": "Comma-separated words. Posts whose title or flair contains one cannot be used to confirm a trade (e.g. wtb, giveaway).",
+        "defaultValue": ""
+      },
+      "blackList": {
+        "type": "paragraph",
+        "label": "Users whose flair the bot never changes",
+        "helpText": "Comma or newline separated usernames. They can still confirm trades and their partners still get credit.",
+        "defaultValue": "",
+        "validationEndpoint": "/internal/settings/validate/username-list"
+      },
+      "getsFlairFrom": {
+        "type": "string",
+        "label": "Also count confirmations from these subreddits",
+        "helpText": "Comma-separated subreddit names. Start with * to include every trusted SwapBot subreddit except the ones listed after it.",
+        "defaultValue": "",
+        "validationEndpoint": "/internal/settings/validate/subreddit-list"
+      },
+      "commentValidator": {
+        "type": "string",
+        "label": "Required comment format (regex)",
+        "helpText": "Regular expression every confirmation comment must match (case-insensitive). Leave blank to disable.",
+        "defaultValue": "",
+        "validationEndpoint": "/internal/settings/validate/regex"
+      },
+      "boosterCheckCountThreshold": {
+        "type": "number",
+        "label": "Flair-booster alert: recent confirmations",
+        "helpText": "Alert mods when a user confirms at least this many trades within the window below. 0 disables the alert.",
+        "defaultValue": 0,
+        "validationEndpoint": "/internal/settings/validate/non-negative-number"
+      },
+      "boosterCheckHoursThreshold": {
+        "type": "number",
+        "label": "Flair-booster alert: window (hours)",
+        "helpText": "0 disables the alert.",
+        "defaultValue": 0,
+        "validationEndpoint": "/internal/settings/validate/non-negative-number"
+      },
+      "boosterCheckMaxScore": {
+        "type": "number",
+        "label": "Flair-booster alert: maximum score",
+        "helpText": "Only users (and partners) with fewer confirmations than this are considered. 0 disables the alert.",
+        "defaultValue": 0,
+        "validationEndpoint": "/internal/settings/validate/non-negative-number"
+      },
+      "messageThresholds": {
+        "type": "paragraph",
+        "label": "Private messages by score",
+        "helpText": "One '<confirmations>: <message>' per line; the user is messaged once when they reach exactly that score. Write \\n for a line break.",
+        "defaultValue": "",
+        "validationEndpoint": "/internal/settings/validate/message-thresholds"
+      },
+      "botAliases": {
+        "type": "string",
+        "label": "Old bot usernames",
+        "helpText": "Comma-separated usernames of this subreddit's previous swap bot. Tagging them counts as tagging this app.",
+        "defaultValue": "",
+        "validationEndpoint": "/internal/settings/validate/username-list"
+      },
+      "confirmationDelaySeconds": {
+        "type": "number",
+        "label": "Processing delay (seconds)",
+        "helpText": "Wait this long before handling a comment that tags the bot or a partner's confirmation reply, so AutoModerator and the spam filter can remove it first. 0 handles comments immediately.",
+        "defaultValue": 10,
+        "validationEndpoint": "/internal/settings/validate/non-negative-number"
+      },
+      "discordRoles": {
+        "type": "paragraph",
+        "label": "Discord roles by score",
+        "helpText": "One '<confirmations>: <Discord role ID>' per line. Added in this subreddit's Discord server (set up on r/RegExrSwapBot) when a user who trades on Discord or linked their accounts reaches that score. Lower roles are kept.",
+        "defaultValue": "",
+        "validationEndpoint": "/internal/settings/validate/threshold-map"
+      },
+      "discordModContactText": {
+        "type": "string",
+        "label": "Discord: moderator contact text",
+        "helpText": "Added after 'If you did NOT complete such a transaction, please DO NOT REPLY to this message' when the bot asks a Discord trade partner to confirm, for example 'and message the moderators'.",
+        "defaultValue": ""
+      }
+    }
+  }
+}

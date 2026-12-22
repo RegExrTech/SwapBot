@@ -1,0 +1,26 @@
+{
+  "name": "swapbot",
+  "version": "2.0.0",
+  "private": true,
+  "description": "SwapBot trade-confirmation bot for Reddit, running on Devvit Web with a shared Redis database.",
+  "scripts": {
+    "build": "esbuild src/server/main.ts --bundle --platform=node --target=node22 --format=cjs --sourcemap --outfile=dist/server/index.cjs",
+    "check": "tsc --noEmit",
+    "test": "tsc -p tsconfig.test.json && node --test \"build-test/**/*.test.js\"",
+    "dev": "npm run build && (npm run build -- --watch=forever & devvit playtest; kill $! 2>/dev/null)",
+    "deploy": "npm run check && npm test && npm run build && devvit upload",
+    "launch": "npm run deploy && devvit publish --public",
+    "login": "devvit login"
+  },
+  "dependencies": {
+    "@devvit/web": "~0.15.0",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.0.0",
+    "devvit": "~0.15.0",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.9.0"
+  }
+}

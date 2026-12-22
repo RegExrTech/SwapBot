@@ -1,0 +1,11 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "module": "CommonJS",
+    "moduleResolution": "Node10",
+    "noEmit": false,
+    "rootDir": "src",
+    "outDir": "build-test"
+  },
+  "include": ["src/server/core", "src/server/db", "src/server/discord", "src/server/__tests__"]
+}
