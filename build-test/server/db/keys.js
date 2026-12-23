@@ -103,6 +103,8 @@ exports.keys = {
     flairTemplates: (sub) => `${exports.KEY_PREFIX}:flairtemplates:${sub}`,
     /** STRING marker: the subreddit's mods were messaged about a flair problem. Expires after a day. */
     flairProblemNotice: (sub) => `${exports.KEY_PREFIX}:flairproblem:${sub}`,
+    /** STRING marker: the super admins were told about this installation. Expires after an hour. */
+    installNotice: (sub) => `${exports.KEY_PREFIX}:installnotice:${sub}`,
     /** STRING account creation time (epoch ms). Never changes, so never expires. */
     userCreated: (user) => `${exports.KEY_PREFIX}:usercreated:${user}`,
     /** STRING marker so a message_thresholds DM is only sent once per user, subreddit and count. */

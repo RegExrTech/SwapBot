@@ -168,7 +168,7 @@
       "superAdmins": {
         "type": "string",
         "label": "Super admins",
-        "helpText": "Comma-separated usernames that can run $commands on every subreddit without triggering modmail notifications.",
+        "helpText": "Comma-separated usernames that can run $commands on every subreddit without triggering modmail notifications. They also get a DM whenever a subreddit installs SwapBot.",
         "defaultValue": "regexr"
       },
       "recentPartnerWindowHours": {

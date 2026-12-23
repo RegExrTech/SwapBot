@@ -118333,6 +118333,8 @@ var keys = {
   flairTemplates: (sub) => `${KEY_PREFIX}:flairtemplates:${sub}`,
   /** STRING marker: the subreddit's mods were messaged about a flair problem. Expires after a day. */
   flairProblemNotice: (sub) => `${KEY_PREFIX}:flairproblem:${sub}`,
+  /** STRING marker: the super admins were told about this installation. Expires after an hour. */
+  installNotice: (sub) => `${KEY_PREFIX}:installnotice:${sub}`,
   /** STRING account creation time (epoch ms). Never changes, so never expires. */
   userCreated: (user) => `${KEY_PREFIX}:usercreated:${user}`,
   /** STRING marker so a message_thresholds DM is only sent once per user, subreddit and count. */
@@ -121551,6 +121553,26 @@ These users were skipped because their history on that subreddit was transferred
 ${skipped.map((who) => `* ${who}`).join("\n")}${more}`;
 }
 
+// src/server/core/installs.ts
+var DUPLICATE_WINDOW_SECONDS = 60 * 60;
+async function notifySuperAdminsOfInstall(s, installer) {
+  if (!await setOnce(s.kv, keys.installNotice(s.currentSub), s.now(), DUPLICATE_WINDOW_SECONDS)) {
+    return;
+  }
+  const sub = `r/${(await s.loadCurrentConfig()).subredditDisplayName}`;
+  const trust = await s.registry.isTrusted(s.currentSub) ? `${sub} is on the trusted list, so SwapBot is ready to use there.` : `${sub} isn't on the trusted list yet, so SwapBot tells users there that the subreddit isn't authorized to use it. To allow it, add it with "SwapBot: trusted subreddits" on r/${s.global.hubSubreddit}.`;
+  const text3 = `${installer ? `u/${installer}` : "A moderator"} installed SwapBot on ${sub}.
+
+${trust}`;
+  for (const admin of s.global.superAdmins) {
+    try {
+      await s.reddit.sendPrivateMessage({ to: admin, subject: truncateSubject(`SwapBot was installed on ${sub}`), text: text3 });
+    } catch (error) {
+      s.log.warn(`Could not tell u/${admin} about the installation on ${sub}: ${errorMessage(error)}`);
+    }
+  }
+}
+
 // src/server/discord/util.ts
 var DISCORD_KOFI_TEXT = "\n\n---\nBuy the developer a coffee: <https://kofi.regexr.tech>";
 var MAX_MESSAGE_AGE_MS = 48 * 60 * 60 * 1e3;
@@ -122987,7 +123009,16 @@ post(
   },
   OK
 );
-post("/internal/triggers/on-app-install", async () => publishCurrentConfig(await buildServices()), OK);
+post(
+  "/internal/triggers/on-app-install",
+  async (req) => {
+    const event = asObject(req.body);
+    const s = await buildServices(asText(asObject(event.subreddit).name) || void 0);
+    await publishCurrentConfig(s);
+    await notifySuperAdminsOfInstall(s, asText(asObject(event.installer).name).toLowerCase() || void 0);
+  },
+  OK
+);
 post("/internal/triggers/on-app-upgrade", async () => publishCurrentConfig(await buildServices()), OK);
 async function scheduleImportRuns(runAtMs) {
   for (const runAt of runAtMs) {

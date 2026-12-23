@@ -39,6 +39,7 @@ Path                                                       | What it is         
 [`src/server/core/config.ts`](src/server/core/config.ts)   | Settings parsing + validation                              | `Config.py`, `wiki_helper.run_config_checker`
 [`src/server/core/importer.ts`](src/server/core/importer.ts) | In-app loader for the legacy database                    | —
 [`src/server/core/readiness.ts`](src/server/core/readiness.ts) | "Import complete" gate                                 | —
+[`src/server/core/installs.ts`](src/server/core/installs.ts) | DMs the super admins when a subreddit installs the app | —
 [`src/server/db/swapDb.ts`](src/server/db/swapDb.ts)       | Transaction database on Redis                              | `server.py`
 [`src/server/db/keys.ts`](src/server/db/keys.ts)           | Redis key schema (the external contract)                   | `database/*.json` layout
 [`src/server/devvit/`](src/server/devvit/)                 | Adapters to `@devvit/web/server` (Reddit API, Redis, settings, fetch) and the Discord REST API | PRAW, `requests`
@@ -181,6 +182,10 @@ polling). Because every subreddit now shares one bot account:
   special-cased the invitation too).
 * A DM that says `unlink discord` unlinks the sender's Discord account (see
   "Discord" below).
+
+When a subreddit installs the app, every super admin gets a DM from the app
+account saying who installed it and whether the subreddit is on the trusted list
+yet (with how to add it). A trigger delivered twice sends only one message.
 
 The same commands are in the subreddit's mod menu ("SwapBot: …" items, plus
 "remove this confirmation" on comments), but only for its moderators who are also
@@ -562,6 +567,7 @@ Key                                        | Type   | Contents
 `q:flair-all:<sub>`                        | zset   | usernames for "refresh everyone's flair" (flair only)
 `q:announce:<sub>`                         | zset   | JSON messages from the hub for that sub's modmail
 `flairtemplates:<sub>` / `flairproblem:<sub>` | string | the sub's user flair template IDs (10 minutes) / mods were told about a flair problem (a day)
+`installnotice:<sub>`                      | string | super admins were told about this installation (an hour)
 `discord:servers`                          | hash   | sub → Discord server JSON (IDs only, no tokens; hub menu)
 `q:discord-roles`                          | zset   | `<sub>\|<discordId>` role updates for the hub
 `discord:pairing`                          | hash   | Discord ID → pending link request (code, Reddit username; 30 minutes)

@@ -4,7 +4,7 @@
  * Every entry point declared in devvit.json is handled here:
  *
  *   triggers   POST /internal/triggers/on-comment-create   every new comment (replaces polling)
- *              POST /internal/triggers/on-app-install       publish this subreddit's config
+ *              POST /internal/triggers/on-app-install       publish this subreddit's config, tell the super admins
  *              POST /internal/triggers/on-app-upgrade       publish this subreddit's config
  *   scheduler  POST /internal/scheduler/process-queues     every minute: queues, heartbeat, import
  *              POST /internal/scheduler/poll-inbox         every minute: DM commands/lookups
@@ -39,6 +39,7 @@ import {
   unknownFlairTemplates,
 } from './core/flair';
 import { describeImport, getImportState, runImportStep, startImport } from './core/importer';
+import { notifySuperAdminsOfInstall } from './core/installs';
 import { isReady, markReady, NOT_READY_MESSAGE } from './core/readiness';
 import { BULK_FLAIR_BATCH, publishCurrentConfig, runInboxTick, runQueueTick } from './core/scheduler';
 import { consoleLogger } from './core/services';
@@ -122,7 +123,17 @@ post(
   OK,
 );
 
-post('/internal/triggers/on-app-install', async () => publishCurrentConfig(await buildServices()), OK);
+post(
+  '/internal/triggers/on-app-install',
+  async (req) => {
+    // The payload is {installer, subreddit}: Devvit's AppInstall event.
+    const event = asObject(req.body);
+    const s = await buildServices(asText(asObject(event.subreddit).name) || undefined);
+    await publishCurrentConfig(s);
+    await notifySuperAdminsOfInstall(s, asText(asObject(event.installer).name).toLowerCase() || undefined);
+  },
+  OK,
+);
 post('/internal/triggers/on-app-upgrade', async () => publishCurrentConfig(await buildServices()), OK);
 
 // -------------------------------------------------------------------- scheduler
