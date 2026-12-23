@@ -213,7 +213,7 @@
         "type": "string",
         "label": "Moderator flair text",
         "helpText": "Extra text placed at the start of moderators' flair, e.g. Mod. Leave blank for none.",
-        "defaultValue": ""
+        "defaultValue": "Mod"
       },
       "displayModCount": {
         "type": "boolean",
@@ -299,21 +299,21 @@
         "type": "number",
         "label": "Flair-booster alert: recent confirmations",
         "helpText": "Alert mods when a user confirms at least this many trades within the window below. 0 disables the alert.",
-        "defaultValue": 0,
+        "defaultValue": 3,
         "validationEndpoint": "/internal/settings/validate/non-negative-number"
       },
       "boosterCheckHoursThreshold": {
         "type": "number",
         "label": "Flair-booster alert: window (hours)",
         "helpText": "0 disables the alert.",
-        "defaultValue": 0,
+        "defaultValue": 6,
         "validationEndpoint": "/internal/settings/validate/non-negative-number"
       },
       "boosterCheckMaxScore": {
         "type": "number",
         "label": "Flair-booster alert: maximum score",
         "helpText": "Only users (and partners) with fewer confirmations than this are considered. 0 disables the alert.",
-        "defaultValue": 0,
+        "defaultValue": 10,
         "validationEndpoint": "/internal/settings/validate/non-negative-number"
       },
       "messageThresholds": {
