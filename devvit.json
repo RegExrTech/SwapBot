@@ -5,6 +5,7 @@
     "dir": "dist/server",
     "entry": "index.cjs"
   },
+  "sourceIgnores": ["/legacy_impl/", "*.jsonl"],
   "permissions": {
     "redis": true,
     "reddit": true,

@@ -313,6 +313,12 @@ links, without partner usernames.
    hub; the import adds the legacy subreddits); its DM command admins are
    assigned with **SwapBot: DM command admins**.
 
+   Publishing also sends the project's source to Reddit for review: everything in
+   the project directory except what the root `.gitignore` and `sourceIgnores` in
+   `devvit.json` exclude (and `node_modules/`, `.env` and `.git/`). `sourceIgnores`
+   keeps out `legacy_impl/` (the old bot, whose config files hold credentials) and
+   `*.jsonl` (import and backfill files, which hold user data).
+
 ### Setting up Discord
 
 1. SwapBot uses one Discord bot on every server. Invite it to each server. It
